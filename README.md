@@ -1,5 +1,3 @@
-# Salve Salve fml
-
 <a href="https://github.com/Phones">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/neofetch-dark.svg">
