@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1002" height="449" viewBox="0 0 1002 449" font-family="ConsolasFallback,Consolas,'SFMono-Regular',Menlo,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="16px">
+<style>
+@font-face { src: local('Consolas'), local('Consolas Bold'); font-family: 'ConsolasFallback'; font-display: swap; -webkit-size-adjust: 109%; size-adjust: 109%; }
+.key {fill: #ffa657;} .value {fill: #a5d6ff;} .add {fill: #3fb950;} .del {fill: #f85149;}
+.cc {fill: #616e7f;} .art {font-size: 6.34848px; font-weight: bold; fill: #c9d1d9;} .eye {fill: #f0b72f;}
+text, tspan {white-space: pre;}
+</style>
+<rect width="1002" height="449" fill="#161b22" rx="15"/>
+<g fill="#e6edf3">
+<text x="15" y="20.4" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⠀⠀⠀⠀⠀⠀⠀⠀⡴⠱⡘⢜⢘⢜⢜⢎⢵⢕⢵⢕⢵⢕⢵⢕⢧⣫⡺⣜⢮⣣⡳⣕⢽⡸⣜⠼⣜⢼⢸⢜⢼⢸⢜⢼⢸⢜⠼⡜⡼⣜⢼⢸⢸⢨⢪⠪⢬⠸⡐⢕⢢⢡⣡⡷⠄⠀⢀⢀⣀⣀⣠⣀⣤⡤⡤⡤⣤⣄⣀⣀⣀⠀⡂⠐⠀⠄⠄⡀⠠⠀⡀⠀⠂⠀⠄⠀⠄⠀⡀⠄⠀⠄⢀⠠⠀⠀⠀⠀⠀⠀</text>
+<text x="15" y="26.7" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⠀⠀⠀⠄⠠⠀⢁⡞⢎⠪⡊⡎⣆⢳⡱⡣⡫⡳⡕⡽⣸⢪⡣⡳⡣⡧⡳⣕⢧⢧⢳⢕⢵⢕⢵⡹⡜⡎⣎⢮⢪⢪⢎⠮⡺⡸⡕⡕⡕⡕⡕⢕⢕⠵⣑⢍⣎⡦⠾⠒⢋⣩⡤⠴⡲⠫⡩⢩⢑⠌⡒⡰⡐⢔⠰⠰⡐⠔⢔⢐⠍⢍⠍⢝⢓⠲⠤⣤⣤⣁⡀⠁⠂⠡⢀⠅⡀⢁⠀⠄⠂⠐⢀⠀⠨⠀⠂⡀⠀⠀</text>
+<text x="15" y="33.1" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⠀⠠⠐⠀⣠⠎⡞⡨⡊⡎⡢⢣⢪⢪⢪⢪⡪⡪⡪⡪⣎⢇⢧⢫⢺⡸⡪⡳⡝⡜⡮⡺⡸⡜⡎⣎⢎⢮⢪⢪⢪⢪⢪⢪⢪⢣⢣⠣⠣⢎⣪⡳⠵⠚⢊⣉⡤⠴⣒⢫⠩⡢⡪⡸⡐⢕⠸⡐⡢⡑⡌⡢⢊⠢⡑⡱⠨⡪⡘⢔⢡⠱⡘⢔⠅⡕⡑⡔⡰⡘⠍⢝⢒⡲⢤⣄⣀⠂⠂⠨⠀⠅⢂⠠⢈⠀⡁⡀⠀⠀</text>
+<text x="15" y="39.4" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⢀⣤⣴⣾⡏⣸⠜⡌⡆⡇⢇⢇⢇⢇⢳⡇⢾⢸⢸⢪⢪⢣⢣⢣⡇⣹⢎⠮⡺⡸⡪⡪⣪⢪⡪⡎⡮⡪⡪⡣⡣⡣⡣⢣⢃⣲⣱⠾⠛⢉⣡⠤⢖⡫⡹⡸⡨⣓⢢⢣⢣⠪⡢⢣⠱⡑⡕⢌⢢⢑⢌⢌⢪⢘⢌⠜⢌⢆⢣⢃⢇⢇⢇⢇⢇⢣⢱⢸⠰⡘⡘⡌⡢⡊⢔⠰⡨⣋⡓⠖⠦⢤⣤⣈⣀⠀⠂⠂⠢⠀</text>
+<text x="15" y="45.8" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⣼⣿⣿⣿⠁⣏⢜⠰⡱⡸⡸⡐⡅⣇⡇⡇⢸⢎⢎⢎⢇⢇⢇⢽⠇⡏⣎⢎⢮⢪⢳⢩⡪⡪⡪⣪⢪⡪⡪⣊⠦⡱⣸⠴⠛⣉⡤⢖⠯⡙⡌⣎⢲⢱⢱⡡⡣⡪⣊⢎⢪⢌⢪⢊⢎⢪⢨⢢⠱⡨⡢⡱⡨⠢⡢⡣⢱⢑⠕⢕⢱⢑⠕⡕⡱⡑⢕⢑⢕⠱⡑⡱⡘⢌⢆⢇⠲⡠⡱⡑⢍⢆⠢⡊⢌⢍⠫⢓⢒⢂</text>
+<text x="15" y="52.1" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⣿⣿⣾⣿⡄⣗⢸⠨⡒⢌⢢⢱⢱⢱⠱⣹⠈⣇⢣⢱⠸⡰⡑⢼⠀⡧⢪⠪⡪⡺⡸⡸⡘⡜⡜⡜⣜⠜⣌⣶⠞⢋⡥⣖⠫⣍⢎⢎⢎⢮⢪⡪⡎⡞⡜⡜⡜⡜⡔⡕⡕⢜⢔⢱⠨⡢⡃⢎⠪⡢⢱⠨⡪⡘⡌⢎⢢⠣⡱⡑⢕⢸⠨⡊⢆⢣⢱⢑⢆⠇⡇⢎⢪⢊⢎⢜⢜⢜⢔⢕⢕⢢⠣⡪⡢⢣⢑⡑⢌⠢</text>
+<text x="15" y="58.5" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⣿⣷⣿⣿⣧⠘⡕⡸⠨⡊⡢⡱⠨⡢⣓⡌⡇⢹⢘⢔⠱⡑⡕⣿⢠⡏⢖⢱⢱⢱⢱⢑⠕⡕⢜⣜⠴⠛⣉⡤⡞⡝⡲⣸⢸⢢⢣⢣⢣⢣⡣⡣⡣⡳⡑⡕⡕⡕⢜⢌⢎⢢⠱⡘⡌⢆⢪⢘⢌⢌⢆⠣⡊⡢⡑⡅⡣⠱⡰⡘⡌⡆⢇⠣⡃⡇⡕⡅⡇⡕⢕⠕⡕⡱⡱⡱⡱⡸⡸⡰⡱⡱⡑⡕⢜⢔⠕⡌⡪⡘</text>
+<text x="15" y="64.8" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⡜⣿⠟⣫⣭⣧⡘⢮⣨⠪⡢⢊⢅⢇⣳⠞⣡⡌⢣⡑⢌⠪⡨⡇⢸⢉⢎⢎⢎⢪⢊⢲⣥⠗⢋⣥⠴⡫⡣⡳⡸⡸⡪⡪⡪⡪⡕⣕⢕⢕⢕⢝⠼⡸⡘⡌⢎⢪⠪⡊⢆⢅⢣⢑⢅⠕⡌⢆⠕⢔⢌⢊⠢⡱⢨⠢⠪⡘⠔⢌⢢⢱⢑⢕⢕⢱⢱⢸⢸⢸⢸⡸⡸⡸⣜⢜⢜⢜⢜⢜⢜⢜⢜⢜⡜⡜⡜⡜⡜⡌</text>
+<text x="15" y="71.2" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⣿⢨⣾⣿⣿⣿⣿⣶⣌⣙⠚⠓⢋⣩⣴⣾⣿⣿⣌⢧⠱⢡⢢⠃⣞⢉⠦⢣⣑⡥⠗⢉⡤⣚⢕⠵⡍⡎⡎⡎⡎⡎⡎⡎⡎⡇⣇⢇⡇⣇⢇⢇⢣⠱⡑⢌⢊⠆⡕⢜⠰⡑⢌⠆⢆⠣⡊⡢⡑⢅⢢⠡⡃⡊⡢⡑⡱⢘⢌⢊⢢⠱⡑⡕⢜⢔⢕⢕⢕⢕⡕⡵⡹⡜⡎⡗⡝⣎⢗⢝⢵⡹⡜⣕⢕⢕⢕⢕⢕⢕</text>
+<text x="15" y="77.5" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⢇⣿⣿⣿⡿⣯⣿⣿⣿⣿⢹⣿⣿⣿⣿⣿⢿⣿⣿⣦⡍⣉⡙⢀⡧⢑⡬⠗⣉⠴⣚⢏⢖⡱⡱⡹⡸⡸⡸⢜⢜⢜⢌⢎⠮⡺⡸⡨⡪⢢⠣⡃⡇⡣⢪⠨⡂⢇⠪⡂⡣⡊⢆⠣⡑⢅⠕⢔⠡⡑⢔⢑⠌⡢⢑⢌⠢⡑⢔⢑⠌⡎⢎⡪⡪⡪⡪⡪⡪⡪⡪⣎⢗⡝⡼⡱⣝⢜⡎⣗⠵⣕⢽⢸⢕⣝⡎⡎⡇⡇</text>
+<text x="15" y="83.9" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⡸⣿⣿⡿⣿⣿⣿⣿⣾⣿⢸⣿⣿⣿⣻⣾⣿⣿⣾⣿⡇⠓⠺⠠⠟⣩⠴⣚⠵⣍⢆⢇⢇⢇⢇⢇⢇⢇⢎⢎⢎⢎⢪⢊⢎⠪⠢⡣⠪⠢⠣⡑⡌⢆⠥⡑⢜⢐⠕⢌⠢⢊⢢⣑⣘⣔⣡⣵⣬⣬⣦⣢⣑⣨⣂⠢⡑⢌⠢⡢⠱⡘⡬⢢⢣⢣⡓⡕⡕⡕⣕⢕⢕⡕⡕⡇⡎⡧⡳⡱⣝⢜⡎⡧⡳⣱⢹⡪⣫⢺</text>
+<text x="15" y="90.2" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⡇⣿⣿⣿⣿⡿⣷⣿⣿⣿⡜⣿⣿⣽⣿⡿⣯⣷⣿⣿⡇⢘⣡⢖⢏⢏⡜⡪⣚⠬⡣⡣⡣⡱⡡⡣⡱⢱⢘⢌⠎⡜⢌⢎⠢⡃⢇⠪⡊⠕⢅⢃⡊⠆⣣⢜⣠⠧⠼⠚⠚⠋⠉⠉⠁⢀⠀⢀⠀⡀⡀⢢⡤⢄⣉⣉⠓⠣⢮⣰⢑⢱⠸⡨⢪⢪⢸⡸⡸⡸⡸⡸⡱⡱⡹⡸⡪⡮⡳⣝⢜⢵⡱⡝⣎⢮⢣⡫⡪⡪</text>
+<text x="15" y="96.6" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⣿⣼⣿⣿⣷⣿⣿⣿⣾⣿⣇⢻⣿⣿⣽⣿⣿⠿⢋⡡⡖⢏⢎⢖⡳⡹⡪⡪⡲⡩⡪⡪⡪⢪⢘⢌⠪⡢⠱⡘⡌⡪⢊⠢⡃⡪⢂⠇⣪⢸⣠⠵⠖⠛⠉⠁⠠⠀⠔⠀⡂⠨⠀⡁⢁⠂⠈⡀⠠⠀⠄⠄⠙⢆⢂⢊⢍⢒⠲⠤⡣⡑⡅⡇⡕⡕⡜⡜⡜⡎⣇⢏⢮⡪⡮⣳⡹⣜⢽⢜⣕⢧⡳⡹⣜⢎⡗⡽⡸⡭</text>
+<text x="15" y="102.9" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⣿⣿⣿⣿⣾⣿⣿⣽⣿⣽⣿⢸⣿⠿⠛⣉⠴⡎⡫⢜⢜⢔⢵⢱⢱⢹⢸⢸⢘⢌⢎⢜⠜⡌⡪⡂⢇⢎⠪⢌⠢⡊⡢⡑⢌⠂⣥⠾⠒⠉⠀⠠⢀⠐⢈⢀⠁⠌⠠⢁⠐⡀⡁⠄⡀⠂⡁⢀⠂⠐⢈⠀⡂⠌⢳⡂⡢⢡⢑⢑⢌⠢⡃⡎⡎⡎⡎⡎⡎⣞⢼⢱⡣⡳⣝⢼⡪⣗⢽⢕⢯⡳⣹⡹⣜⢵⢝⢮⡫⡮</text>
+<text x="15" y="109.3" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⣿⣿⣿⣾⣿⣿⣾⣿⡿⠿⠛⣁⢤⢖⡫⠖⢝⡪⡫⣣⢫⡺⡸⡱⡱⡕⡕⡕⢕⢕⢑⠜⢌⢢⠱⡘⢔⢂⠣⡑⡑⢌⠪⡰⠕⠋⠀⠄⠂⡈⠠⠁⠄⠂⢐⠀⠌⠠⢁⠐⠠⠠⠀⠄⠐⠀⠄⠠⠀⡁⠄⠠⠀⡂⠄⠙⢖⢅⠢⡑⠔⢅⢣⠱⡘⡌⡎⡎⡪⡪⡪⣣⢫⢎⢮⡳⣝⢮⡫⣏⣗⢽⣪⢺⡪⡳⡝⡕⡗⣕</text>
+<text x="15" y="115.6" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⣿⣿⣯⣿⠿⠛⣋⣡⢴⢺⡙⣎⢎⡗⣕⢽⡱⣝⠼⡜⡎⡞⡌⡇⡇⡏⢎⢜⢔⠱⡐⡅⡣⢊⠬⡨⠢⡑⡡⣊⡬⠚⢉⠠⠐⢀⠁⡐⠠⠐⠠⠈⠠⠈⠄⠐⡐⠐⡀⢂⠁⢐⠈⠄⠡⠐⠀⠂⠀⠄⢀⠊⠠⠐⢀⠁⠄⠳⡡⡊⢜⢐⠅⡪⢪⢘⢜⢜⢜⢜⢜⢎⢇⢗⢵⡹⣪⡳⣝⢮⢎⣗⢕⣗⢝⣝⢮⢺⢸⢸</text>
+<text x="15" y="122.0" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⠟⢋⣡⢴⢲⢫⢳⢬⢳⡱⡝⡼⣱⢫⢞⢵⡹⣪⢝⢎⢮⢪⠪⡢⡃⢎⠪⡰⢘⠌⡆⡪⡐⡅⠪⡐⣑⡬⠚⠁⡀⠌⢀⠀⢂⠀⢂⢐⠐⠀⠂⢁⠈⠄⠁⠂⡐⠠⠀⠂⡈⠀⢸⣧⣄⠠⠐⠈⢀⠠⠐⠀⠀⠡⠠⠈⠄⠂⠹⣜⢐⠅⡪⢘⠔⡱⢸⢘⢜⠜⡜⡜⡜⡎⣇⢯⡪⣞⢜⣎⢧⡳⡽⣜⢵⣣⢳⡱⡕⡕</text>
+<text x="15" y="128.3" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⢟⡫⡱⢞⡵⣝⢵⢽⣕⢵⢹⢪⢎⢧⢫⢮⢺⢜⢎⠎⡎⢎⢪⠢⡊⡪⢨⠢⡑⡑⢌⢂⠢⣊⡵⠚⠁⠠⠐⠠⠀⠠⠀⢂⠠⠈⢠⣄⠂⡁⢐⠀⢂⠈⠄⢁⠠⠐⠈⡀⠄⠁⣼⣿⣿⣳⣄⠈⡀⡀⠌⠀⠀⠀⠡⠐⢀⠨⢀⠘⢦⢑⠌⡢⡑⢜⢌⢪⢪⠸⡸⡨⡪⡺⡜⡮⡺⣪⢳⢕⢗⡝⡮⣪⢳⡱⡱⡊⡎⢎</text>
+<text x="15" y="134.7" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⣗⢽⡹⡵⣝⢮⡳⣕⢇⡗⡝⣜⢕⢵⢹⢪⢪⠢⡃⡇⡣⠣⡑⢕⠱⠨⡢⡃⣒⣊⡴⠕⠋⠁⢀⠄⢈⠀⠐⢀⠈⠀⠂⠀⠌⢠⣟⢌⢶⡀⠂⠄⠂⡐⠠⠀⡐⢀⠁⠠⠠⢀⣿⣿⣿⣹⣿⡇⠀⠀⠂⠀⠀⠀⠀⠡⠀⠄⠠⠠⠈⢮⠰⡐⡑⢔⠡⡂⡇⡕⡇⡗⢝⠜⢜⢜⢜⢜⢜⢪⠣⡣⡣⡣⡣⡣⡣⠣⡪⠪</text>
+<text x="15" y="141.0" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⢮⡣⣯⡺⣪⡳⡹⡜⡵⡱⣝⢜⢜⢼⢌⠪⡢⢣⠱⡨⠲⢑⡪⣒⣥⠧⠗⠚⠉⢁⠠⠀⠄⡁⠄⢀⠂⠈⠄⠂⠀⡁⠈⡨⠀⠀⠙⣇⢎⢟⢦⡈⠠⢀⠂⠐⠀⠄⠈⠄⠂⣸⣿⣿⡷⣿⣽⠃⠀⠀⠀⠀⠀⠀⠀⠀⠡⠀⡁⢐⠠⠈⢧⠢⡑⡡⡑⢌⢆⢣⠣⡣⡣⡣⢣⠪⡢⢣⠣⡱⢱⢑⠕⡜⡌⢎⠪⠪⡨⡊</text>
+<text x="15" y="147.4" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⡳⣝⢮⡺⣕⢽⡱⡝⣎⢳⢱⢕⢝⡜⠒⠓⠚⠒⠒⠒⠚⠉⡉⢀⠠⠀⡐⢀⠁⠄⠄⠂⠄⠄⠐⢀⠂⣷⠀⠂⠠⠀⠂⠄⠀⠀⠀⠈⢷⡨⠢⡛⣦⡀⠂⠌⠀⠂⠁⠐⢀⣿⣿⣿⡯⣿⣽⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠁⠄⡀⠄⠂⡈⢧⢊⠔⢌⠢⢢⢑⢌⢆⠕⡜⡰⡑⡌⡆⡣⢪⠢⣑⠱⡨⢌⢪⢨⠱⡐⡌</text>
+<text x="15" y="153.7" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⢽⡸⣕⢯⡪⡣⡳⡹⡜⡜⡎⡎⡖⡺⡙⡫⢙⡙⣹⠀⠅⢂⠐⡀⠐⠠⠐⡀⠄⠂⡀⠂⡐⠐⠈⠠⠀⣿⠀⠨⠀⠀⡊⠀⠀⠀⠀⠀⠀⢳⡣⢘⠌⣝⢆⠁⠄⠂⠀⡁⢸⣿⣿⣿⣷⢿⣻⡆⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠐⡀⠄⠂⠠⠈⢧⢊⠢⡑⢅⠪⡐⢅⠪⠢⡑⢌⢆⠣⡊⡢⠱⡐⢕⠜⢔⢑⠔⡑⢌⢢</text>
+<text x="15" y="160.1" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⡇⣏⢮⡳⡝⡎⣇⢗⢕⡕⡕⢕⢱⢑⢌⠢⡑⢔⢸⡀⠌⢀⠐⡀⠅⠂⡁⠄⠐⢀⠐⠀⠄⡈⠀⠅⢰⣿⠀⠀⠡⠐⠀⠀⠀⠀⠀⠀⠀⠀⢳⡡⢑⢔⢙⢗⣄⠐⢁⠀⣿⣿⣿⣿⣿⣹⣿⡇⠀⠀⠀⠀⠀⠀⠀⠀⣴⣿⡆⠀⠂⡀⠂⠂⠈⣆⢱⠨⠢⡑⢌⠢⡃⢕⢘⢌⠪⡊⡢⡊⡪⡨⡂⠇⠕⣂⣣⠵⠛⠉</text>
+<text x="15" y="166.4" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⢕⢕⢧⢫⢎⢗⢵⡱⡱⡱⡪⡪⢪⠸⡐⢅⠣⡑⣸⡇⢈⠠⠀⡂⢐⠀⡂⠐⠈⠀⡀⢈⠠⠀⡈⠄⢸⣿⠀⠀⠀⠅⠀⠀⠀⠀⠀⠀⠀⠀⠀⢳⠢⣑⠱⡡⢝⢷⣄⢀⢻⣿⣿⣿⣿⣏⣿⣿⡀⠀⠀⠀⠀⠀⠀⠀⣿⣿⣿⢸⡀⢐⠀⠁⠄⠘⡆⢅⠕⢌⠢⡑⢌⠢⡑⠔⡑⢌⠢⣊⣒⡴⠾⠚⠋⠉⠠⢀⠂⠅</text>
+<text x="15" y="172.8" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⢕⠥⡳⢭⡳⡹⡜⡎⡎⡎⡎⡎⡆⡣⡊⡢⡑⢅⢊⡇⢀⠠⠁⠄⠂⠂⡐⠀⠂⠁⠀⡀⠐⠀⡀⠂⣿⣿⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠘⡇⡆⡇⡇⣇⢫⢺⢹⡈⣿⣿⣿⣿⣿⣽⣾⣧⠀⠀⠀⠀⠀⠀⢰⣿⣿⡟⢸⠹⡄⠐⠈⡀⠂⢹⡔⢡⣑⣨⣬⠦⠵⠼⠞⠒⠛⢉⢉⠠⢀⠂⡂⡑⠀⡑⠠⡁⠅</text>
+<text x="15" y="179.1" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⢕⢕⢝⢼⡪⡳⡹⡪⡪⡺⡸⡸⡨⠢⡑⠔⢌⠢⢊⡇⠀⠄⠅⠨⢀⠁⠄⡈⢀⠁⠠⠐⠈⠀⢐⠀⣿⣿⡄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢻⢸⢨⢪⢢⢓⢽⢬⢧⢸⣿⣿⣿⣿⣷⣻⡿⣧⡀⠀⠀⠀⢠⣿⣿⣿⠃⢼⡑⡽⡄⢁⠀⠌⠀⢫⠉⢁⢀⠠⡀⡢⢐⠠⢊⠨⡀⡂⢌⢐⠨⡀⠢⠀⢌⢐⠠⢁</text>
+<text x="15" y="185.5" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⢕⢕⢝⣎⢮⢳⡹⣕⢝⢜⢜⠜⡌⢎⢜⠨⠢⡑⠅⡇⠐⠀⠅⠀⡂⠀⢂⠠⠀⠐⠀⠂⡀⠁⠄⢠⣿⡷⣷⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣾⣦⠘⡔⡕⡕⣕⢝⡮⣎⠾⣆⢻⣿⣿⣿⣿⣧⣿⢿⣷⣄⠀⠀⠀⠙⠋⣡⠆⡼⢜⢔⣳⡀⠌⢀⠡⠘⠄⠄⠄⠄⡠⠠⠠⠠⠠⡠⠠⠠⠠⠠⠠⠠⢐⠀⡂⡂⠌⠄</text>
+<text x="15" y="191.8" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⢕⢕⢵⡱⡕⣕⢝⢜⢜⢕⢕⢕⢑⠕⠔⢅⠣⢡⠡⡇⠈⡀⠨⠀⢐⠈⠀⠄⢀⠁⢈⠀⠄⠂⠁⣸⡿⣽⣿⣧⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⣿⣿⡇⡇⡇⡯⣪⡳⡹⡮⣻⢺⢄⢻⣿⣿⣿⣿⣷⣟⢯⣿⣷⣤⣤⣤⣾⡟⢰⠏⣖⢵⢭⣧⠐⠠⠐⡀⠨⠨⠐⠡⢐⠨⢐⠡⢁⢂⠅⠅⠅⡡⢁⢊⢐⠀⡂⠄⠅⡊</text>
+<text x="15" y="198.2" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⡣⡣⡣⡳⡱⡱⡱⡕⢇⢇⢇⢣⠱⡩⢊⠢⡑⢅⢢⡇⠠⠀⡂⠡⠀⠂⢁⠐⠀⠠⠀⠄⠐⠐⠀⣿⣿⣞⣷⣿⣦⠀⠀⠀⠀⠀⠀⠀⠀⣸⣿⣿⠇⡇⢧⢫⢞⢮⢯⡻⣪⢯⢯⣦⠙⣿⣿⣿⣿⣿⣿⣾⣯⢿⢿⣻⡿⢡⢞⢏⡮⡳⡳⣟⠀⢂⠐⢐⠀⠅⠅⠅⡂⢌⢐⠨⢐⢐⠨⢐⢁⢂⢂⠂⠢⠀⡂⠅⡁⡂</text>
+<text x="15" y="204.5" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⢪⢪⠪⡣⡣⡣⡣⡣⡣⡱⡸⢰⠱⡨⠢⡑⢌⠢⣸⠃⠐⡀⠂⠨⠀⠡⠀⠠⠈⢀⠐⠀⠂⢈⢀⣿⣿⣿⣞⣯⣿⣷⡀⠀⠀⠀⠀⠀⣾⣿⣿⣿⠄⡏⣞⢼⣝⢮⣳⣝⣗⡯⣷⡝⣗⣌⡛⢿⣿⣿⣿⣿⣿⣿⣿⠞⣡⢏⢗⣳⢝⢮⡓⡇⠐⠀⠄⠂⡐⠈⠔⠡⢐⢐⢐⠨⢐⢐⠨⢐⢐⠐⡐⠨⠨⠀⡂⠅⡂⢂</text>
+<text x="15" y="210.9" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⢕⠕⡕⢕⠕⢕⠕⢕⠕⡕⢅⠣⡑⢌⢊⢪⢔⠝⣡⡚⡍⢟⠻⣲⣄⠈⠄⠂⠠⠀⠄⠂⠁⡀⢸⣿⣿⣿⣿⣧⡻⣾⣿⣶⣄⣀⠀⠀⢙⣿⣫⣿⢀⡯⣎⢷⢵⣻⢵⣻⢮⣟⣮⢯⣷⣳⢯⣲⢬⣙⠛⠛⠛⣋⡥⢾⢡⣫⢧⣳⣫⡳⣵⡇⠈⡈⡀⡁⠐⠄⠡⡁⡂⡂⡂⢌⢐⢐⠨⢐⢐⠨⠠⠡⢑⠀⢂⠢⠨⠠</text>
+<text x="15" y="217.2" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⡢⢃⠎⠆⢇⠣⡱⢡⢑⢌⠢⡑⢌⠢⡑⡐⡎⣰⢫⡒⡕⡕⡮⡢⣻⡀⢂⠀⠂⠠⠀⠐⠀⠄⢈⢻⣿⣿⣿⣿⣿⣮⡿⣾⢿⣿⢿⣿⢿⣟⣿⠇⣼⣝⣞⡽⣽⣺⡽⡾⣽⣺⣽⣻⢾⢽⢯⣟⣟⡾⣽⣻⣻⣫⣗⣯⣳⣝⣗⢧⡳⡽⣼⠁⠠⠀⠄⠐⠈⢐⠀⡂⡂⡂⡂⡂⡂⠢⠨⢐⢐⠨⠨⠨⢐⠀⠢⡈⡂⠅</text>
+<text x="15" y="223.5" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⠬⠦⠵⠵⠥⠧⠮⠦⠥⠦⠵⠬⠦⠥⠦⠼⢠⡧⡣⡣⡣⡣⡳⡸⡌⡇⠠⠀⠂⠐⠈⠀⠡⠀⣮⢢⡙⢿⣿⣿⣿⣿⣿⣷⣿⣽⣛⣻⣻⣻⠏⣴⡣⣗⣗⣟⣞⡾⣽⢽⣳⣟⣾⣺⢯⡿⣽⣞⣯⣟⣷⣳⢷⣳⢯⣞⣞⢮⣞⢵⡫⡞⡾⠀⠄⠡⠀⠡⠈⡀⡂⢐⢐⢐⢐⢐⠨⠨⡈⡂⠢⠨⠨⠨⢐⠀⠅⡂⡂⠅</text>
+<text x="15" y="229.9" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⡶⠶⣶⣶⣶⣶⣶⣶⣶⣶⣶⣶⢲⣶⣶⣶⢸⡸⡸⡸⡸⡸⡸⢜⠜⢿⠀⢁⠈⠀⠂⠁⠨⠀⣏⢢⢹⢆⡙⢿⣿⣿⣿⣿⣿⣿⣿⣿⠟⣡⢾⢵⣫⢷⢽⣺⣳⢯⢿⣽⣳⣻⣺⣞⣿⢽⣷⣻⣗⣿⣺⡽⣯⢯⣟⡾⣝⣗⣗⢽⣺⣹⡇⡽⣄⠁⠄⠁⠄⠄⢐⠀⠆⡂⡂⡂⠅⢅⠢⠨⠨⠨⠨⠨⡐⠀⠅⡂⡂⠅</text>
+<text x="15" y="236.2" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⠔⡳⢸⣿⣿⡿⣿⢿⣟⣿⠘⣯⣼⣿⡿⣿⠸⡎⡎⡎⡎⡎⡎⢧⡹⡜⡆⠐⠀⠁⠄⠁⠌⢰⢧⠱⣘⢌⢽⢲⠬⣉⣉⣉⣉⣉⣉⡥⡾⡽⡽⣝⣽⢽⣫⢷⢯⣟⣽⣞⡷⣯⢷⣻⢾⣻⣞⡷⣽⣞⣷⣻⡽⣽⣺⢽⣳⣳⡳⡳⡽⡼⢀⣯⠯⠗⣈⠀⢂⠠⠐⠀⠡⡂⠢⠨⠨⡐⠨⠨⠨⡨⠨⢂⢌⠀⠅⡂⡂⠅</text>
+<text x="15" y="242.6" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⣰⢃⣾⣿⣯⣿⣿⢿⣿⣿⢸⣿⣻⣯⣿⣿⡄⣧⢑⢅⢇⢣⢣⠳⡜⡎⣧⠈⠄⠂⢈⠠⠁⢸⡚⡜⡜⣎⢗⡵⡳⡕⡯⣝⣼⡺⣝⡮⣷⢯⣟⣞⣞⡯⡿⡽⣽⣺⣞⣷⣻⡽⣯⣟⣯⢷⣯⣻⣳⢟⣞⣷⣻⣳⢯⣟⣗⣗⡽⣽⢺⠃⠀⣴⣶⣿⣿⣷⣄⠠⠀⡁⠨⡐⡡⠡⡑⡨⡈⡊⢌⢄⢑⢐⢐⠀⢅⢂⠢⠡</text>
+<text x="15" y="248.9" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⢡⣾⣿⣯⣿⢷⣿⢿⣷⣿⢸⣿⣽⣯⣷⣿⣧⠸⡰⡡⡣⡣⡱⡑⣕⢕⢽⡀⢂⠠⠐⢀⠁⣾⢩⢱⢹⡸⡵⣝⢵⢝⣽⡺⣜⣞⣗⡽⣽⢽⣞⡾⣳⣻⡽⣯⣷⠷⠷⠛⠚⢛⣉⣉⣉⣉⣉⣉⡛⢛⡷⣗⣟⡾⡽⣞⣾⣪⢟⣺⠃⢐⠈⣿⣿⣿⢿⣿⣿⡆⠀⢐⠀⠤⠠⠡⠠⡠⠠⡈⠄⠄⢄⠄⢤⠀⢅⠢⠨⠨</text>
+<text x="15" y="255.3" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⣿⡿⣷⣿⣽⣿⣻⡿⣷⣿⢸⣿⣽⣯⣷⡿⣿⡆⢳⡱⡡⡣⡱⡱⡑⡕⠕⣇⢀⠀⠠⠐⢀⣇⢣⢣⡫⡞⡮⣳⡫⡯⣞⣞⢷⢵⣳⢽⢾⣽⣺⡵⡻⠗⣋⣡⣴⣶⢾⣟⣟⣯⢿⢯⢿⡽⡯⡿⡯⣟⣯⢿⡽⣽⢯⣗⡷⣫⡽⠃⢀⢐⠀⣿⣿⡿⣿⣿⣽⣿⡌⢂⢀⢑⠅⡑⢅⠢⢑⠨⠨⠨⢂⠊⢔⠀⡂⡊⠌⢌</text>
+<text x="15" y="261.6" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⣿⣟⣿⡷⣿⣽⣯⣿⣟⡿⢸⣿⣳⣿⣽⣟⣿⡇⠀⠳⣕⢜⢨⠢⡃⢎⠥⣻⠀⠐⠀⡁⢰⡧⡳⡕⣕⢯⡺⣕⢽⢝⡮⡾⡽⡽⣞⡯⣟⣞⣷⣻⣻⣟⡿⣽⢾⣽⣻⢾⣽⢾⣻⣻⡽⣯⣟⣟⣯⣟⡷⣯⢿⢽⡽⣮⢯⡟⠁⠀⠂⢐⠀⣿⣿⣿⡿⣟⣿⣿⣷⠀⢅⢂⢊⠔⡐⠌⡂⠅⢅⠅⢅⢊⢔⠀⠆⡊⠌⡂</text>
+<text x="15" y="268.0" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⣿⣯⣿⣻⣟⣷⣿⣳⣿⡇⣼⣿⣯⣷⡿⣯⣿⡇⢈⠠⠘⢮⡪⡘⡌⡢⠣⡘⡇⢈⠀⠄⠸⣼⡨⢕⡕⡇⣗⢵⡹⣕⢯⣫⢯⢯⢷⣻⡽⣗⣷⣟⡷⣯⢿⣽⣻⢾⣽⣻⢾⣻⡽⣯⣟⣷⣳⣟⣾⣺⢽⣳⢿⡽⣹⡷⠋⢀⠀⡁⠌⠠⢸⡏⣿⣿⣿⣿⣿⡿⣿⣇⢂⠢⢂⢊⠔⡁⡊⢌⢂⢊⠔⡐⢬⠀⠕⡨⠨⡐</text>
+<text x="15" y="274.3" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⣿⢷⣿⣻⣽⣿⢾⣿⣽⡇⣿⣷⡿⣷⡿⣟⣷⡗⠠⠀⠐⢀⠉⠓⠾⠮⠵⠾⠛⠀⠄⠁⠠⠈⠻⢵⡱⡕⡕⣗⢝⢮⡳⡳⡯⣟⣽⣳⣻⣽⢾⣞⣯⢿⣽⢾⣯⢿⣳⣟⡿⣽⢯⡷⣗⣷⣗⣟⣾⣺⢯⢯⣟⣾⠟⠁⡀⠂⡐⢀⠂⡁⢸⣿⡘⣿⣿⣾⣿⣿⣿⣿⡄⢊⠔⡐⠌⢔⠨⢂⢂⢂⢊⠔⢸⠀⢕⠠⡑⡐</text>
+<text x="15" y="280.7" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⣿⡿⢹⣿⣯⣿⣟⣷⣿⢠⣿⣯⣿⣟⣿⣿⣻⣯⠐⡀⠁⠀⠄⢂⠀⠄⠂⠀⢐⠀⢂⠀⠅⠐⡀⠄⠙⢮⣍⣳⢹⣕⢯⢏⡯⣳⣳⢯⡾⣽⡻⣾⢽⡯⡿⣽⢾⣻⣽⢾⣻⣽⢯⡿⣽⢞⡷⣽⣺⣞⣯⣯⠗⠁⠠⠐⠀⠂⡂⠄⠂⠄⣼⣿⣧⢻⣿⣿⣽⣾⣿⣿⣧⠐⡨⢐⠑⢄⠕⡐⡡⢂⠅⢌⢼⠀⡅⠢⡂⡊</text>
+<text x="15" y="287.0" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⣿⡇⣾⡿⣷⣿⣻⣽⣿⢸⣿⣿⣽⣿⣽⣾⡿⣿⠀⠀⠄⠁⡀⠄⠐⠀⠌⠈⡀⠄⠀⠠⠂⠀⠄⡀⠅⡀⠉⠳⢧⣏⣗⡯⡯⣳⢯⣗⣟⣗⣯⢿⡽⣯⢿⡽⣯⢿⣺⢿⡽⣞⣯⡯⣯⢯⣯⢷⣽⠾⠋⠁⡐⠈⠄⠅⢊⠐⡀⢂⠡⠀⣿⣿⣿⣇⢿⣿⡿⣿⣿⣾⣿⡄⠪⡐⢡⠡⢂⠢⡂⢅⢊⠔⢸⠀⡊⢔⢐⠌</text>
+<text x="15" y="293.4" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⣿⢰⣿⣿⢿⣽⣿⣻⡇⣾⣿⣷⡿⣯⣿⣷⢿⣿⠀⠁⡀⠄⠀⡀⠂⠁⠄⠁⠄⠨⠀⢈⠀⡈⠄⠂⠠⢀⠂⠂⡀⠈⠛⠺⢽⣽⣽⣺⣺⡳⣽⢯⡯⣿⢽⣻⣽⣻⡽⣏⣯⣯⣷⣻⣽⠿⠚⠉⢀⠀⠂⡁⠄⠡⢈⠐⡀⡂⢐⠀⡂⢸⣿⣿⣿⣿⣆⢿⣿⠿⢛⣩⣍⡃⡅⢌⢂⠪⡐⡡⠨⢂⢂⢊⢼⠀⢕⠐⢔⠨</text>
+<text x="15" y="299.7" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⡏⣼⣿⣟⣿⣿⣽⣿⢡⣿⣿⣾⣿⣿⣷⠿⠛⣋⡀⠂⢀⠠⠀⠄⠂⠁⡀⢁⠂⡁⢂⠐⡀⠄⠂⡁⠌⠠⠠⠁⠄⠌⠠⠐⠀⡀⠉⠉⠙⠛⡮⣯⢿⢽⢯⣷⣻⣞⣯⢯⣗⣯⣤⣤⡆⠀⠄⠁⠄⢂⢁⠐⡈⡐⠐⠐⡀⢂⠐⢐⠀⣾⣿⠿⠟⢛⣉⣬⠀⢿⣿⣿⡿⢁⢌⢂⠢⡑⡐⠌⢌⢂⢊⠔⢸⠀⡣⠡⠡⢊</text>
+<text x="15" y="306.1" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⢱⣿⣿⣟⣿⣽⣿⣟⣼⡿⠿⠚⣋⣥⣴⢤⣴⢤⡄⢂⠀⠠⠀⠄⠐⠀⠄⠐⠠⠐⡀⠂⡀⢂⠁⠠⠐⡀⠂⠄⠡⠀⠅⡈⠄⠠⠈⠄⠡⠀⡯⣯⣻⢽⢯⢾⣺⣞⣞⡯⣗⣟⣞⢮⡇⠠⢁⠨⠐⡀⢂⢐⢀⠂⢁⠁⠄⠂⡈⠄⢨⣤⣶⡶⣿⣻⣫⠏⡸⢄⠻⠋⡠⠪⡐⡐⢅⠢⢊⠌⡂⠪⡐⠌⢼⠀⡣⠡⢃⠅</text>
+<text x="15" y="312.4" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⣍⣍⣉⣉⣉⣩⣭⡥⣴⣶⡾⣟⣯⣯⢷⣻⣞⡿⡇⢀⠠⠐⠀⠐⢀⠁⠄⠁⠂⡁⠄⠂⡀⠂⠌⡀⠂⠄⠡⠈⠄⡁⡂⢐⠈⠠⠁⡐⢈⠀⣇⡷⡯⣯⢿⢽⣳⣗⡯⣯⣗⡯⣞⣯⡇⠈⠄⠠⢁⠐⡠⢐⠀⢂⠀⠂⠈⠄⡐⢠⣿⢷⢷⣟⣿⣺⠏⠐⠒⠚⠒⠓⠚⠒⠒⠒⠒⠚⠒⠒⠚⠒⠒⠓⠚⠀⡇⠅⢕⠨</text>
+<text x="15" y="318.8" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⠿⠿⠿⠿⠿⠿⠷⠿⠿⠾⠿⠿⠷⠿⠿⠾⠷⠿⠷⠀⡀⠄⠂⠁⠀⠄⠂⡈⠄⠐⢀⠁⡀⢁⠂⠐⢈⠠⠁⠨⠐⢀⠂⡐⠈⠄⡁⠄⢐⠀⡷⣹⣺⢽⢽⣽⣺⣺⢽⣳⣳⢯⣗⢗⡇⢈⠠⠈⡀⠂⠄⠂⠰⠀⠂⢁⠐⡐⠀⠾⠿⠿⠿⠛⣋⡠⢊⠍⢍⠍⢍⠍⡍⢍⠍⡍⢍⠍⡍⢍⠍⡍⢍⢍⢹⠀⡇⠕⡡⢊</text>
+<text x="15" y="325.1" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⢒⢒⢒⢒⢒⢒⢒⢒⢒⢒⢒⢒⢒⢒⢒⢒⢒⢒⢲⠀⠄⢀⠄⠈⡀⠄⠂⠠⠀⠁⠄⠂⠐⠠⠈⡈⠠⠐⠈⠠⠈⠄⠐⡀⢁⠂⠄⠂⠐⠀⣟⢞⡮⣯⣻⣺⢞⣽⢽⣺⣺⢽⣺⢝⡇⠠⠀⡁⢐⠀⡊⢠⠓⡆⠁⠄⡀⢠⢒⢒⢒⢒⢒⠩⡂⢌⠢⡡⢑⠌⡢⢑⠌⡂⢅⠪⡐⡡⢊⠔⡡⢊⠔⡐⣸⠀⡇⢕⠨⡰</text>
+<text x="15" y="331.5" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⢂⠕⡐⠡⢂⠕⡐⠅⠢⡑⡐⠅⡊⠔⡁⡊⠔⡐⣸⠀⠐⡀⠠⠀⠠⢀⠊⡀⢁⠐⢀⠈⡀⠅⠂⡀⢂⠁⡈⠠⠈⡀⠁⠄⡀⠂⡐⠈⡈⠀⡷⣝⢞⣞⡾⣺⢯⣗⡯⣗⡯⣟⡮⡯⡇⠐⡀⠐⠠⠐⢀⡎⠌⢼⠀⠂⣠⠣⢂⢑⠐⠅⠢⢑⠨⢂⠕⡈⠢⢑⠨⡐⢌⠌⡢⢑⠰⠨⡂⢕⠨⡂⢕⠨⣸⠀⡇⢅⠕⡰</text>
+<text x="15" y="337.8" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⣈⣉⣉⣉⣉⣉⣊⣉⣉⣉⣉⣉⣉⣉⣉⣉⣉⣉⣉⣈⡀⠄⠂⠀⠂⠄⢠⣉⡀⠐⡀⠄⠠⠐⠀⠐⡀⣈⠀⢂⠠⠀⠡⠐⠀⠄⠠⠀⢐⠀⡟⡮⣫⢮⢯⢯⣳⡳⡯⣗⡯⣗⢯⠯⡇⠐⠀⡈⠠⠁⣈⣁⣉⣉⣁⣀⣉⣉⣉⣉⣉⣉⣉⣉⣉⣉⣉⣉⣉⡑⢕⡌⢢⠑⢌⠢⡑⡑⢌⠢⡑⢌⠢⡑⣸⠀⡇⢕⠨⢢</text>
+<text x="15" y="344.2" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⣿⢿⡿⣿⢿⣿⣻⣿⣻⣟⣿⣻⣟⣿⣻⣟⣿⣻⣯⡿⣷⡀⠂⠄⠌⢠⣿⣯⣿⣄⠠⢀⠠⠀⢈⠐⢠⣿⣆⠠⠀⠂⠁⢀⠁⢀⠂⠈⠠⠀⡷⣝⢽⢵⣻⢽⢮⣞⡯⣗⣟⢮⢗⣏⡇⠈⠄⠄⠂⠼⠿⠿⠿⠻⠟⠻⠿⣿⣻⣟⣿⣻⣟⣿⣻⣟⣿⣻⣟⣿⣦⣌⡓⢬⡢⡑⢌⢌⠢⡃⢕⢡⢑⠌⢼⠀⡇⢅⢕⢱</text>
+<text x="15" y="350.5" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⣿⣿⣻⣿⣻⣾⢿⣾⣯⣿⣽⣯⣿⣽⡷⣟⣷⡿⣾⣻⣟⣷⡀⠐⢠⣿⡿⣞⣯⣿⣆⠀⠠⠐⢀⠀⣾⡿⣿⣦⠀⠅⡈⠠⠀⠂⠂⢁⣁⣠⣏⢮⢯⡳⡽⣽⢳⡳⡯⡷⡽⣝⣽⣪⢧⢶⡖⣶⣒⣲⢖⣞⣟⢟⣟⣗⣶⢦⢍⡙⠿⣯⣿⣽⣯⣿⣯⣿⣯⣿⣽⣿⣿⣦⣌⠓⢦⣑⠌⡌⡢⠪⡐⡅⢽⠀⡇⠕⢔⠜</text>
+<text x="15" y="356.9" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⣿⣯⣿⣟⣿⣻⣿⣻⣾⡿⣷⣿⢷⣿⢿⣿⣻⣿⣻⣿⣽⣿⣷⣀⣾⡿⣟⣿⢿⣽⣿⣧⠈⡀⠂⣼⣿⠿⠟⢛⣃⣠⠤⣖⢖⢯⡻⣭⡫⣳⢽⢕⣗⢽⣝⣗⢯⢯⢯⣫⢯⣞⣞⡾⣝⡷⣝⡮⣞⡮⣯⢾⣺⢽⣺⢞⣞⣯⡳⡽⣷⢌⠻⢿⣯⣷⣿⣷⣿⣯⣿⣷⣿⣟⣿⣿⣶⣌⡒⢵⡈⢎⢆⢇⢺⠀⡇⢇⢕⢌</text>
+<text x="15" y="363.2" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⠿⠿⠿⠿⠟⠿⠻⠿⠟⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠃⡀⠐⣋⣥⢖⡺⡭⡳⢵⢕⢮⢳⢕⡽⣪⣞⢵⢝⣵⡳⡯⣞⣞⡽⡽⡵⣫⢗⣗⣗⡯⡷⣝⣗⡯⣗⡯⡯⣟⣞⣯⢯⡯⣷⡳⡯⣟⢞⣽⣻⣦⡙⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⢛⠛⠛⡂⠉⣎⢎⢎⢼⠀⡏⡆⢕⢸</text>
+<text x="15" y="369.6" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⢐⢐⢁⠢⢁⠢⠡⠂⠅⠅⠅⢅⠑⠌⡂⠅⡊⢄⢑⠨⢐⠡⠡⡑⠡⡑⠡⡑⠡⡑⠡⡑⢉⣴⠻⡍⣎⢮⢪⡳⢭⢳⡹⣕⢯⡳⣝⣞⢮⣫⢗⣵⢽⣺⢵⣳⢽⢽⢝⡽⣝⣞⢮⢯⣻⢽⣺⢽⣳⡻⡽⡽⣺⣺⣫⣗⢗⡽⣽⡺⣽⡺⡮⣮⢿⢦⡉⢌⠊⢌⠊⢌⠊⢌⠊⢌⢂⢊⠌⢂⡼⡅⡧⡣⢺⠀⡇⢇⢅⢳</text>
+<text x="15" y="375.9" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⢐⢐⢐⠨⢐⠨⢈⠌⠌⠌⠌⠄⠅⠅⡂⠅⡂⡂⡂⠌⡐⡈⠢⢈⠢⢈⠢⢈⠢⠨⠈⣰⢟⡸⡸⡜⡜⣜⢕⡝⣎⢇⡯⣪⡳⣝⢞⢮⣳⢽⣝⡮⡷⡽⣵⡳⡯⡯⣫⢯⣞⣞⡽⣝⡮⡿⡽⣽⣺⢽⢝⡽⡵⣳⡳⣳⢽⢝⣮⣻⡪⣯⣻⣪⣟⡵⡿⣤⠁⡂⡑⠄⡑⠄⡑⡐⡐⠀⠴⠿⠶⠷⠷⠾⠼⠀⡇⡇⡇⢵</text>
+<text x="15" y="382.3" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⣀⣀⣀⣁⣀⣈⣀⣈⣈⣈⣈⣈⣈⣀⣀⣁⣀⣀⣈⢈⣀⣈⣈⣀⡁⣁⣈⣀⣁⠁⡼⡏⡎⡎⡎⡎⡇⡧⡳⡹⣜⢵⢝⢮⡺⣕⢯⣳⢽⢵⡳⡯⣯⣻⡺⣺⢽⢝⡽⣵⡳⣳⣝⣗⡽⣝⢾⢕⡯⣫⢯⡺⡽⣕⢯⢞⢵⢻⡪⣞⢮⣗⣗⣗⣟⡾⣝⢯⣳⡄⢈⣀⣈⣀⣡⣤⢶⣻⣻⣻⡲⣖⢞⢶⢺⠀⡇⣇⢣⢓</text>
+<text x="15" y="388.6" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⠯⡍⡭⣫⢫⢹⠹⡝⡏⢟⢯⡻⡹⡯⣫⢿⢝⡯⣺⢈⣇⡯⡷⢸⠀⡷⡕⣏⠏⡰⡇⡝⡜⡜⣜⢜⢜⡎⡗⣝⢜⢵⡹⣱⢹⣪⢳⣕⢯⡳⣯⡫⣗⢷⢝⣗⢯⢯⢯⢞⣞⣗⢗⡵⡯⡯⣫⣗⢟⡮⣳⢽⢝⡮⣏⣏⡳⣹⡺⣕⡯⣺⢮⣳⡳⡯⡯⡯⣷⢻⣦⠹⣯⡪⡏⣗⢗⣽⣺⡺⣺⣪⢯⢯⢺⠀⣗⢕⢗⢽</text>
+<text x="15" y="395.0" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⢧⠳⡸⡪⡳⡱⣍⢟⢼⢝⣗⡯⡮⡯⣞⡽⣝⢾⢽⠀⣗⡯⡯⣺⠀⣗⢏⡏⣰⢣⢣⢣⡣⡫⡺⡸⡜⡎⡧⡳⣹⢱⢕⢧⡳⣕⢗⡵⣫⢯⣞⢮⢯⢯⢯⢾⢽⢽⢝⣽⢺⡪⣯⡫⡯⣞⢧⣳⢝⣞⡵⣫⢗⣽⣪⣏⢸⣕⢯⡺⡺⣕⣟⢮⣫⢯⢞⡽⣲⢵⡺⣳⡈⢷⡹⡪⡯⣺⣪⢾⣝⢾⢝⣝⢾⠀⡯⣓⢭⡳</text>
+<text x="15" y="401.3" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⡣⣫⠮⡯⣺⢝⡮⣺⢽⣝⣗⡯⡯⡯⣞⡽⡮⡿⣽⠀⣗⡯⡾⣸⠀⡯⣺⢀⡗⡜⡜⡜⡜⡎⡇⣇⢇⢏⢮⢳⡱⡳⣝⡵⡝⡼⣕⢯⡺⣳⢽⢽⢽⢝⡽⣝⢽⣹⣝⡮⣏⡯⣺⢮⢯⣺⢵⣳⡫⣞⣞⢽⢕⢷⢕⢿⠘⡧⣗⢯⣫⢞⡮⣳⡳⣝⣗⡽⣳⢳⣝⢮⡻⣆⠳⡹⡽⡸⡮⡗⣗⢽⣕⢗⢽⠀⣟⢜⢎⢞</text>
+<text x="15" y="407.7" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⠃⡷⣝⡽⡽⣽⢾⣫⣷⣳⡯⣯⢯⣟⣗⡿⣽⢽⣽⠀⣗⢽⢝⣾⠀⣷⠇⣜⢜⢌⢎⢎⢪⢪⢪⢪⢎⡇⡧⣣⡣⡇⢸⢜⢎⢯⢎⡧⣻⣪⡳⣝⣞⢵⣫⢯⢯⢞⣞⣞⡵⣯⡳⣯⡳⣳⢝⡮⣞⢵⡳⣝⢽⢕⡯⣻⡄⢯⢞⣜⢮⡳⣝⣗⢽⣳⡳⡽⣕⢯⡪⡯⣞⢞⣦⠙⠚⠛⠛⠛⠮⡳⡪⡝⢼⠀⣗⢭⢳⠙</text>
+<text x="15" y="414.0" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⠈⡺⡵⡯⡿⡽⣯⢷⡷⣯⢿⣽⣳⣻⢾⢽⣽⣳⣻⠀⡿⡸⢵⢹⠀⡿⢠⠧⢪⢊⢎⢪⢪⢪⢪⢪⢣⢝⢜⢦⠫⡇⢸⢎⢮⢳⡹⡜⣞⢼⢮⡳⣳⢝⡮⡯⣫⢯⣺⢺⣪⢗⡽⣪⢯⢞⣝⢮⡳⡳⣕⢷⢝⡵⣫⡳⡇⡌⢻⣪⢳⢝⢮⡺⣕⢧⢯⢞⡮⡳⣝⢞⢮⡳⡺⣳⡀⠀⠠⠐⠀⣳⢕⢽⢸⠀⡗⡕⣝⠀</text>
+<text x="15" y="420.4" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⠀⠐⢿⣝⡯⡿⣽⢯⢿⢽⣻⣺⣳⡽⣽⢽⣺⢮⣻⠀⡯⡜⡜⢼⠀⡇⡜⢜⢪⢸⢨⢢⢕⢜⢜⢔⢕⢜⢪⢪⡃⡇⢸⡱⡓⡵⡕⣝⢮⡓⣇⢯⢮⣫⢞⣽⣪⢗⣗⡽⡮⡯⣺⡳⣝⣗⢵⡫⣞⣝⢮⢳⢝⢮⡳⡭⡇⢸⣆⠳⡕⡝⡕⡯⡺⣕⢯⢳⡫⣫⡺⣜⢵⢝⣕⢧⠻⣄⠀⠁⠀⢽⢘⢜⢼⠀⡟⡜⠀⠀</text>
+<text x="15" y="426.7" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⠀⠀⠀⠙⡽⡽⡽⣝⣯⣟⡷⣳⣻⣺⡽⣽⣺⡳⣽⠀⡇⡕⢕⢹⡌⢠⢇⢣⠱⡡⢣⠣⡣⡣⡣⡣⡪⡪⡸⡐⡅⡇⢸⢪⢎⢮⢺⢜⢎⢞⢼⢱⡣⣗⢯⡺⡮⣻⢼⡪⡷⡽⣕⢯⢞⡮⣗⢽⡺⣜⢎⣗⢽⡱⡣⡗⣷⢸⡌⢦⠙⣭⣪⢫⡳⢵⢝⢵⢝⢮⢺⡪⡳⡕⡕⠵⣙⢞⢦⠀⠄⢹⢢⢱⢸⠀⠇⠁⠀⠀</text>
+<text x="15" y="433.0" class="art" textLength="419.0" lengthAdjust="spacingAndGlyphs">⠀⠀⠀⠀⠈⠑⠫⠻⣺⢮⣟⣗⡯⡾⣝⡾⣪⢞⢾⠀⡇⢇⠝⢼⠁⡞⡰⡡⢣⠱⡡⢣⢊⢆⢇⢎⢎⢎⢪⢪⢸⡇⢸⡎⡎⡎⡎⡎⡮⡺⡸⡱⣕⢕⡯⣞⡽⡵⡳⣝⢮⡳⡳⣝⡵⣝⢮⡳⣝⢎⡧⡳⡱⡝⣎⡞⣽⠀⡇⡊⠵⡈⢣⣝⢎⡳⣝⢵⢱⢝⡵⡝⡎⡎⡮⡩⡪⢪⢪⣳⡀⢼⠨⠒⠈⠀⠀⠀⠀⠀</text>
+<text x="450.0" y="30" textLength="536.8" lengthAdjust="spacingAndGlyphs">phones@github -———————————————————————————————————————————-—-</text>
+<text x="450.0" y="50" textLength="536.8" lengthAdjust="spacingAndGlyphs"><tspan class="cc">. </tspan><tspan class="key">OS</tspan>:<tspan class="cc"> ................................................. </tspan><tspan class="value">Linux</tspan></text>
+<text x="450.0" y="70" textLength="536.8" lengthAdjust="spacingAndGlyphs"><tspan class="cc">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="cc"> ......................... </tspan><tspan class="value">27 anos, 4 meses, 13 dias</tspan></text>
+<text x="450.0" y="90" textLength="536.8" lengthAdjust="spacingAndGlyphs"><tspan class="cc">. </tspan><tspan class="key">Host</tspan>:<tspan class="cc"> ............................ </tspan><tspan class="value">Engenharia de Computação</tspan></text>
+<text x="450.0" y="110" textLength="536.8" lengthAdjust="spacingAndGlyphs"><tspan class="cc">. </tspan><tspan class="key">Kernel</tspan>:<tspan class="cc"> .............................. </tspan><tspan class="value">Desenvolvedor Python</tspan></text>
+<text x="450.0" y="130" textLength="536.8" lengthAdjust="spacingAndGlyphs"><tspan class="cc">. </tspan><tspan class="key">IDE</tspan>:<tspan class="cc"> .................................... </tspan><tspan class="value">LunarVim, VS Code</tspan></text>
+<text x="450.0" y="150" textLength="17.6" lengthAdjust="spacingAndGlyphs"><tspan class="cc">. </tspan></text>
+<text x="450.0" y="170" textLength="536.8" lengthAdjust="spacingAndGlyphs"><tspan class="cc">. </tspan><tspan class="key">Linguagens.Programação</tspan>:<tspan class="cc"> ....................... </tspan><tspan class="value">Python, C++</tspan></text>
+<text x="450.0" y="190" textLength="17.6" lengthAdjust="spacingAndGlyphs"><tspan class="cc">. </tspan></text>
+<text x="450.0" y="210" textLength="536.8" lengthAdjust="spacingAndGlyphs"><tspan class="cc">. </tspan><tspan class="key">Hobbies.Software</tspan>:<tspan class="cc"> .. </tspan><tspan class="value">Ricing Linux, self-hosting, emuladores</tspan></text>
+<text x="450.0" y="230" textLength="536.8" lengthAdjust="spacingAndGlyphs"><tspan class="cc">. </tspan><tspan class="key">Hobbies.Hardware</tspan>:<tspan class="cc"> .................... </tspan><tspan class="value">Homelab e eletrônica</tspan></text>
+<text x="450.0" y="250" textLength="17.6" lengthAdjust="spacingAndGlyphs"><tspan class="cc">. </tspan></text>
+<text x="450.0" y="270" textLength="536.8" lengthAdjust="spacingAndGlyphs">- Contato -———————————————————————————————————————————————-—-</text>
+<text x="450.0" y="290" textLength="536.8" lengthAdjust="spacingAndGlyphs"><tspan class="cc">. </tspan><tspan class="key">GitHub</tspan>:<tspan class="cc"> ................................. </tspan><tspan class="value">github.com/Phones</tspan></text>
+<text x="450.0" y="310" textLength="536.8" lengthAdjust="spacingAndGlyphs"><tspan class="cc">. </tspan><tspan class="key">LinkedIn</tspan>:<tspan class="cc"> . </tspan><tspan class="value">linkedin.com/in/paulo-henrique-campos-b5414a191</tspan></text>
+<text x="450.0" y="350" textLength="536.8" lengthAdjust="spacingAndGlyphs">- GitHub Stats -——————————————————————————————————————————-—-</text>
+<text x="450.0" y="370" textLength="536.8" lengthAdjust="spacingAndGlyphs"><tspan class="cc">. </tspan><tspan class="key">Repos</tspan>:<tspan class="cc"> .......... </tspan><tspan class="value">6 {Contribuiu: 7}</tspan> | <tspan class="cc"></tspan><tspan class="key">Estrelas</tspan>:<tspan class="cc"> ......... </tspan><tspan class="value">2</tspan></text>
+<text x="450.0" y="390" textLength="536.8" lengthAdjust="spacingAndGlyphs"><tspan class="cc">. </tspan><tspan class="key">Commits</tspan>:<tspan class="cc"> ....................... </tspan><tspan class="value">58</tspan> | <tspan class="cc"></tspan><tspan class="key">Seguidores</tspan>:<tspan class="cc"> ....... </tspan><tspan class="value">7</tspan></text>
+<text x="450.0" y="410" textLength="536.8" lengthAdjust="spacingAndGlyphs"><tspan class="cc">. </tspan><tspan class="key">Linhas de código</tspan>:<tspan class="cc"> .............. </tspan><tspan class="value">22.375 ( </tspan><tspan class="add">22.760++</tspan>, <tspan class="del">385--</tspan> )</text>
+</g>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="112" viewBox="0 0 840 112">
+<style>
+.t{font:600 14px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#1f2328}
+.l{font:400 12px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#656d76}
+.lb{font:400 13px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#656d76}
+.big{font:700 28px ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;fill:#1f2328}
+.v{font:700 13px ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;fill:#1f2328}
+.m{font:400 10px ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;fill:#8c959f}
+.card{fill:#ffffff;stroke:#d0d7de}
+.ic{fill:none;stroke:#656d76;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.e{fill:#ebedf0}
+.rise{animation:rise .8s cubic-bezier(.2,.7,.2,1) backwards}
+.pop{animation:pop .5s cubic-bezier(.2,.7,.2,1) backwards}
+.grow{transform-box:fill-box;transform-origin:50% 100%;animation:grow .9s cubic-bezier(.2,.7,.2,1) backwards}
+.growx{transform-box:fill-box;transform-origin:0 50%;animation:growx 1s cubic-bezier(.6,0,.2,1) backwards}
+@keyframes rise{from{opacity:0;transform:translateY(6px)}}
+@keyframes pop{from{opacity:0}}
+@keyframes grow{from{transform:scaleY(0)}}
+@keyframes growx{from{transform:scaleX(0)}}
+@keyframes f1{0.00%{fill:#c0d1f1}9.17%{fill:#c0d1f1}16.67%{fill:#bce0cd}25.83%{fill:#bce0cd}33.33%{fill:#eddab6}42.50%{fill:#eddab6}50.00%{fill:#dac9f2}59.17%{fill:#dac9f2}66.67%{fill:#b7dfe6}75.83%{fill:#b7dfe6}83.33%{fill:#f1c8c0}92.50%{fill:#f1c8c0}100%{fill:#c0d1f1}}
+.f1{fill:#c0d1f1;animation:f1 72s ease-in-out infinite}
+@keyframes s1{0.00%{stroke:#c0d1f1}9.17%{stroke:#c0d1f1}16.67%{stroke:#bce0cd}25.83%{stroke:#bce0cd}33.33%{stroke:#eddab6}42.50%{stroke:#eddab6}50.00%{stroke:#dac9f2}59.17%{stroke:#dac9f2}66.67%{stroke:#b7dfe6}75.83%{stroke:#b7dfe6}83.33%{stroke:#f1c8c0}92.50%{stroke:#f1c8c0}100%{stroke:#c0d1f1}}
+.s1{stroke:#c0d1f1;animation:s1 72s ease-in-out infinite}
+@keyframes f2{0.00%{fill:#99b4e9}9.17%{fill:#99b4e9}16.67%{fill:#92cdad}25.83%{fill:#92cdad}33.33%{fill:#e1c289}42.50%{fill:#e1c289}50.00%{fill:#c2a7ea}59.17%{fill:#c2a7ea}66.67%{fill:#8bcbd6}75.83%{fill:#8bcbd6}83.33%{fill:#e9a699}92.50%{fill:#e9a699}100%{fill:#99b4e9}}
+.f2{fill:#99b4e9;animation:f2 72s ease-in-out infinite}
+@keyframes s2{0.00%{stroke:#99b4e9}9.17%{stroke:#99b4e9}16.67%{stroke:#92cdad}25.83%{stroke:#92cdad}33.33%{stroke:#e1c289}42.50%{stroke:#e1c289}50.00%{stroke:#c2a7ea}59.17%{stroke:#c2a7ea}66.67%{stroke:#8bcbd6}75.83%{stroke:#8bcbd6}83.33%{stroke:#e9a699}92.50%{stroke:#e9a699}100%{stroke:#99b4e9}}
+.s2{stroke:#99b4e9;animation:s2 72s ease-in-out infinite}
+@keyframes f3{0.00%{fill:#6a92de}9.17%{fill:#6a92de}16.67%{fill:#60b588}25.83%{fill:#60b588}33.33%{fill:#d4a652}42.50%{fill:#d4a652}50.00%{fill:#a67ee0}59.17%{fill:#a67ee0}66.67%{fill:#55b3c3}75.83%{fill:#55b3c3}83.33%{fill:#de7d6a}92.50%{fill:#de7d6a}100%{fill:#6a92de}}
+.f3{fill:#6a92de;animation:f3 72s ease-in-out infinite}
+@keyframes s3{0.00%{stroke:#6a92de}9.17%{stroke:#6a92de}16.67%{stroke:#60b588}25.83%{stroke:#60b588}33.33%{stroke:#d4a652}42.50%{stroke:#d4a652}50.00%{stroke:#a67ee0}59.17%{stroke:#a67ee0}66.67%{stroke:#55b3c3}75.83%{stroke:#55b3c3}83.33%{stroke:#de7d6a}92.50%{stroke:#de7d6a}100%{stroke:#6a92de}}
+.s3{stroke:#6a92de;animation:s3 72s ease-in-out infinite}
+@keyframes f4{0.00%{fill:#3b6fd4}9.17%{fill:#3b6fd4}16.67%{fill:#2e9e62}25.83%{fill:#2e9e62}33.33%{fill:#c68a1c}42.50%{fill:#c68a1c}50.00%{fill:#8a55d6}59.17%{fill:#8a55d6}66.67%{fill:#1f9bb0}75.83%{fill:#1f9bb0}83.33%{fill:#d4543b}92.50%{fill:#d4543b}100%{fill:#3b6fd4}}
+.f4{fill:#3b6fd4;animation:f4 72s ease-in-out infinite}
+@keyframes s4{0.00%{stroke:#3b6fd4}9.17%{stroke:#3b6fd4}16.67%{stroke:#2e9e62}25.83%{stroke:#2e9e62}33.33%{stroke:#c68a1c}42.50%{stroke:#c68a1c}50.00%{stroke:#8a55d6}59.17%{stroke:#8a55d6}66.67%{stroke:#1f9bb0}75.83%{stroke:#1f9bb0}83.33%{stroke:#d4543b}92.50%{stroke:#d4543b}100%{stroke:#3b6fd4}}
+.s4{stroke:#3b6fd4;animation:s4 72s ease-in-out infinite}</style>
+<g class="rise"><rect class="card" x=".5" y=".5" width="839" height="111" rx="12"/>
+<text class="t" x="24" y="30">linguagens</text>
+<text class="m" x="816" y="30" text-anchor="end">por bytes de código nos repositórios</text>
+<clipPath id="bar"><rect x="24" y="44" width="792" height="8" rx="4"/></clipPath><g clip-path="url(#bar)">
+<rect class="f4" x="24.00" y="44" width="362.83" height="8" rx="2" style="transform-box:fill-box;transform-origin:0 50%;animation:f4 72s ease-in-out infinite,growx 1s cubic-bezier(.6,0,.2,1) 0.10s backwards"/>
+<rect class="f3" x="388.83" y="44" width="114.24" height="8" rx="2" style="transform-box:fill-box;transform-origin:0 50%;animation:f3 72s ease-in-out infinite,growx 1s cubic-bezier(.6,0,.2,1) 0.22s backwards"/>
+<rect class="f2" x="505.07" y="44" width="106.51" height="8" rx="2" style="transform-box:fill-box;transform-origin:0 50%;animation:f2 72s ease-in-out infinite,growx 1s cubic-bezier(.6,0,.2,1) 0.34s backwards"/>
+<rect class="f1" x="613.58" y="44" width="96.65" height="8" rx="2" style="transform-box:fill-box;transform-origin:0 50%;animation:f1 72s ease-in-out infinite,growx 1s cubic-bezier(.6,0,.2,1) 0.46s backwards"/>
+<rect class="f1" x="712.23" y="44" width="39.22" height="8" rx="2" style="transform-box:fill-box;transform-origin:0 50%;animation:f1 72s ease-in-out infinite,growx 1s cubic-bezier(.6,0,.2,1) 0.58s backwards"/>
+<rect class="f1" x="753.45" y="44" width="35.36" height="8" rx="2" style="transform-box:fill-box;transform-origin:0 50%;animation:f1 72s ease-in-out infinite,growx 1s cubic-bezier(.6,0,.2,1) 0.70s backwards"/>
+<rect class="f1" x="790.81" y="44" width="23.19" height="8" rx="2" style="transform-box:fill-box;transform-origin:0 50%;animation:f1 72s ease-in-out infinite,growx 1s cubic-bezier(.6,0,.2,1) 0.82s backwards"/>
+</g>
+<g class="pop" style="animation-delay:0.40s"><circle class="f4" cx="28.0" cy="80" r="4"/><text class="lb" x="38.0" y="84" style="fill:#1f2328">CSS<tspan class="m" dx="6">46,1%</tspan></text></g>
+<g class="pop" style="animation-delay:0.48s"><circle class="f3" cx="116.4" cy="80" r="4"/><text class="lb" x="126.4" y="84" style="fill:#1f2328">Shell<tspan class="m" dx="6">14,7%</tspan></text></g>
+<g class="pop" style="animation-delay:0.56s"><circle class="f2" cx="220.4" cy="80" r="4"/><text class="lb" x="230.4" y="84" style="fill:#1f2328">Python<tspan class="m" dx="6">13,7%</tspan></text></g>
+<g class="pop" style="animation-delay:0.64s"><circle class="f1" cx="332.2" cy="80" r="4"/><text class="lb" x="342.2" y="84" style="fill:#1f2328">TypeScript<tspan class="m" dx="6">12,5%</tspan></text></g>
+<g class="pop" style="animation-delay:0.72s"><circle class="f1" cx="475.2" cy="80" r="4"/><text class="lb" x="485.2" y="84" style="fill:#1f2328">SCSS<tspan class="m" dx="6">5,2%</tspan></text></g>
+<g class="pop" style="animation-delay:0.80s"><circle class="f1" cx="565.2" cy="80" r="4"/><text class="lb" x="575.2" y="84" style="fill:#1f2328">Lua<tspan class="m" dx="6">4,7%</tspan></text></g>
+<g class="pop" style="animation-delay:0.88s"><circle class="f1" cx="647.4" cy="80" r="4"/><text class="lb" x="657.4" y="84" style="fill:#1f2328">Outras<tspan class="m" dx="6">3,2%</tspan></text></g></g>
+</svg>

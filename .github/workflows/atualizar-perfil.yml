@@ -1,0 +1,37 @@
+name: Atualizar perfil
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"   # a cada 6 horas
+  workflow_dispatch:         # botão "Run workflow" na aba Actions
+  push:
+    branches: [main]
+    paths: ["scripts/**", "assets/avatar.json"]
+
+permissions:
+  contents: write
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Gerar SVGs
+        run: python scripts/build.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PERFIL_EMAIL: ${{ vars.PERFIL_EMAIL }}   # Settings > Secrets and variables > Actions > Variables
+
+      - name: Commitar se mudou
+        run: |
+          git add assets
+          if git diff --cached --quiet; then echo "nada mudou"; exit 0; fi
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: atualizar perfil [skip ci]"
+          git push

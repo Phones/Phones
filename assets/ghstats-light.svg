@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="220" viewBox="0 0 840 220">
+<style>
+.t{font:600 14px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#1f2328}
+.l{font:400 12px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#656d76}
+.lb{font:400 13px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#656d76}
+.big{font:700 28px ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;fill:#1f2328}
+.v{font:700 13px ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;fill:#1f2328}
+.m{font:400 10px ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;fill:#8c959f}
+.card{fill:#ffffff;stroke:#d0d7de}
+.ic{fill:none;stroke:#656d76;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.e{fill:#ebedf0}
+.rise{animation:rise .8s cubic-bezier(.2,.7,.2,1) backwards}
+.pop{animation:pop .5s cubic-bezier(.2,.7,.2,1) backwards}
+.grow{transform-box:fill-box;transform-origin:50% 100%;animation:grow .9s cubic-bezier(.2,.7,.2,1) backwards}
+.growx{transform-box:fill-box;transform-origin:0 50%;animation:growx 1s cubic-bezier(.6,0,.2,1) backwards}
+@keyframes rise{from{opacity:0;transform:translateY(6px)}}
+@keyframes pop{from{opacity:0}}
+@keyframes grow{from{transform:scaleY(0)}}
+@keyframes growx{from{transform:scaleX(0)}}
+@keyframes f1{0.00%{fill:#c0d1f1}9.17%{fill:#c0d1f1}16.67%{fill:#bce0cd}25.83%{fill:#bce0cd}33.33%{fill:#eddab6}42.50%{fill:#eddab6}50.00%{fill:#dac9f2}59.17%{fill:#dac9f2}66.67%{fill:#b7dfe6}75.83%{fill:#b7dfe6}83.33%{fill:#f1c8c0}92.50%{fill:#f1c8c0}100%{fill:#c0d1f1}}
+.f1{fill:#c0d1f1;animation:f1 72s ease-in-out infinite}
+@keyframes s1{0.00%{stroke:#c0d1f1}9.17%{stroke:#c0d1f1}16.67%{stroke:#bce0cd}25.83%{stroke:#bce0cd}33.33%{stroke:#eddab6}42.50%{stroke:#eddab6}50.00%{stroke:#dac9f2}59.17%{stroke:#dac9f2}66.67%{stroke:#b7dfe6}75.83%{stroke:#b7dfe6}83.33%{stroke:#f1c8c0}92.50%{stroke:#f1c8c0}100%{stroke:#c0d1f1}}
+.s1{stroke:#c0d1f1;animation:s1 72s ease-in-out infinite}
+@keyframes f2{0.00%{fill:#99b4e9}9.17%{fill:#99b4e9}16.67%{fill:#92cdad}25.83%{fill:#92cdad}33.33%{fill:#e1c289}42.50%{fill:#e1c289}50.00%{fill:#c2a7ea}59.17%{fill:#c2a7ea}66.67%{fill:#8bcbd6}75.83%{fill:#8bcbd6}83.33%{fill:#e9a699}92.50%{fill:#e9a699}100%{fill:#99b4e9}}
+.f2{fill:#99b4e9;animation:f2 72s ease-in-out infinite}
+@keyframes s2{0.00%{stroke:#99b4e9}9.17%{stroke:#99b4e9}16.67%{stroke:#92cdad}25.83%{stroke:#92cdad}33.33%{stroke:#e1c289}42.50%{stroke:#e1c289}50.00%{stroke:#c2a7ea}59.17%{stroke:#c2a7ea}66.67%{stroke:#8bcbd6}75.83%{stroke:#8bcbd6}83.33%{stroke:#e9a699}92.50%{stroke:#e9a699}100%{stroke:#99b4e9}}
+.s2{stroke:#99b4e9;animation:s2 72s ease-in-out infinite}
+@keyframes f3{0.00%{fill:#6a92de}9.17%{fill:#6a92de}16.67%{fill:#60b588}25.83%{fill:#60b588}33.33%{fill:#d4a652}42.50%{fill:#d4a652}50.00%{fill:#a67ee0}59.17%{fill:#a67ee0}66.67%{fill:#55b3c3}75.83%{fill:#55b3c3}83.33%{fill:#de7d6a}92.50%{fill:#de7d6a}100%{fill:#6a92de}}
+.f3{fill:#6a92de;animation:f3 72s ease-in-out infinite}
+@keyframes s3{0.00%{stroke:#6a92de}9.17%{stroke:#6a92de}16.67%{stroke:#60b588}25.83%{stroke:#60b588}33.33%{stroke:#d4a652}42.50%{stroke:#d4a652}50.00%{stroke:#a67ee0}59.17%{stroke:#a67ee0}66.67%{stroke:#55b3c3}75.83%{stroke:#55b3c3}83.33%{stroke:#de7d6a}92.50%{stroke:#de7d6a}100%{stroke:#6a92de}}
+.s3{stroke:#6a92de;animation:s3 72s ease-in-out infinite}
+@keyframes f4{0.00%{fill:#3b6fd4}9.17%{fill:#3b6fd4}16.67%{fill:#2e9e62}25.83%{fill:#2e9e62}33.33%{fill:#c68a1c}42.50%{fill:#c68a1c}50.00%{fill:#8a55d6}59.17%{fill:#8a55d6}66.67%{fill:#1f9bb0}75.83%{fill:#1f9bb0}83.33%{fill:#d4543b}92.50%{fill:#d4543b}100%{fill:#3b6fd4}}
+.f4{fill:#3b6fd4;animation:f4 72s ease-in-out infinite}
+@keyframes s4{0.00%{stroke:#3b6fd4}9.17%{stroke:#3b6fd4}16.67%{stroke:#2e9e62}25.83%{stroke:#2e9e62}33.33%{stroke:#c68a1c}42.50%{stroke:#c68a1c}50.00%{stroke:#8a55d6}59.17%{stroke:#8a55d6}66.67%{stroke:#1f9bb0}75.83%{stroke:#1f9bb0}83.33%{stroke:#d4543b}92.50%{stroke:#d4543b}100%{stroke:#3b6fd4}}
+.s4{stroke:#3b6fd4;animation:s4 72s ease-in-out infinite}@keyframes ring{from{stroke-dashoffset:276.5}}</style>
+<g class="rise"><rect class="card" x=".5" y=".5" width="839" height="219" rx="12"/>
+<text class="t" x="24" y="34">estatísticas</text>
+<text class="m" x="286" y="34" text-anchor="end">último ano</text>
+<g class="pop" style="animation-delay:0.20s"><g class="ic" transform="translate(24,54)"><circle cx="8" cy="8" r="3"/><path d="M1 8h4M11 8h4"/></g><text class="lb" x="52" y="66">commits</text><text class="v" x="286" y="66" text-anchor="end">11</text></g>
+<g class="pop" style="animation-delay:0.27s"><g class="ic" transform="translate(24,84)"><circle cx="4" cy="3.5" r="1.8"/><circle cx="4" cy="12.5" r="1.8"/><circle cx="12" cy="12.5" r="1.8"/><path d="M4 5.3v5.4M12 10.7V6.5a2 2 0 0 0-2-2H7.5M9 3l-1.5 1.5L9 6"/></g><text class="lb" x="52" y="96">pull requests</text><text class="v" x="286" y="96" text-anchor="end">0</text></g>
+<g class="pop" style="animation-delay:0.34s"><g class="ic" transform="translate(24,114)"><circle cx="8" cy="8" r="6"/><circle cx="8" cy="8" r="1" fill="currentColor"/></g><text class="lb" x="52" y="126">issues</text><text class="v" x="286" y="126" text-anchor="end">0</text></g>
+<g class="pop" style="animation-delay:0.41s"><g class="ic" transform="translate(24,144)"><path d="M1.5 8S4 3.5 8 3.5 14.5 8 14.5 8 12 12.5 8 12.5 1.5 8 1.5 8z"/><circle cx="8" cy="8" r="2"/></g><text class="lb" x="52" y="156">code reviews</text><text class="v" x="286" y="156" text-anchor="end">0</text></g>
+<g class="pop" style="animation-delay:0.48s"><g class="ic" transform="translate(24,174)"><path d="M3 13.5V3a1.5 1.5 0 0 1 1.5-1.5H13v10H4.5A1.5 1.5 0 0 0 3 13a1.5 1.5 0 0 0 1.5 1.5H13"/></g><text class="lb" x="52" y="186">contribuiu em</text><text class="v" x="286" y="186" text-anchor="end">2</text></g>
+<rect x="305" y="24" width="1" height="172" fill="#eaeef2"/>
+<text class="t" x="372" y="34" text-anchor="middle">rank</text>
+<circle cx="372" cy="112" r="44" fill="none" stroke="#eaeef2" stroke-width="7"/>
+<circle class="s3" cx="372" cy="112" r="44" fill="none" stroke-width="7" stroke-linecap="round" stroke-dasharray="276.5" stroke-dashoffset="254.7" transform="rotate(-90 372 112)" style="animation:s3 72s ease-in-out infinite,ring 1.4s cubic-bezier(.2,.7,.2,1) .3s backwards"/>
+<text x="372" y="122" text-anchor="middle" style="font:700 28px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#1f2328">C</text>
+<text class="m" x="372" y="191" text-anchor="middle">top 92%</text>
+<rect x="439" y="24" width="1" height="172" fill="#eaeef2"/>
+<text class="t" x="466" y="34">contribuições por mês</text>
+<rect class="f1 grow" x="470" y="173.0" width="21" height="3.0" rx="3" style="animation:f1 72s ease-in-out infinite,grow .9s cubic-bezier(.2,.7,.2,1) 0.30s backwards"><title>dez/2025: 0</title></rect>
+<text class="m" x="480.5" y="191" text-anchor="middle">d</text>
+<rect class="f1 grow" x="499" y="173.0" width="21" height="3.0" rx="3" style="animation:f1 72s ease-in-out infinite,grow .9s cubic-bezier(.2,.7,.2,1) 0.35s backwards"><title>jan/2026: 0</title></rect>
+<text class="m" x="509.5" y="191" text-anchor="middle">j</text>
+<rect class="f1 grow" x="528" y="173.0" width="21" height="3.0" rx="3" style="animation:f1 72s ease-in-out infinite,grow .9s cubic-bezier(.2,.7,.2,1) 0.40s backwards"><title>fev/2026: 0</title></rect>
+<text class="m" x="538.5" y="191" text-anchor="middle">f</text>
+<rect class="f1 grow" x="557" y="173.0" width="21" height="3.0" rx="3" style="animation:f1 72s ease-in-out infinite,grow .9s cubic-bezier(.2,.7,.2,1) 0.45s backwards"><title>mar/2026: 0</title></rect>
+<text class="m" x="567.5" y="191" text-anchor="middle">m</text>
+<rect class="f1 grow" x="586" y="173.0" width="21" height="3.0" rx="3" style="animation:f1 72s ease-in-out infinite,grow .9s cubic-bezier(.2,.7,.2,1) 0.50s backwards"><title>abr/2026: 0</title></rect>
+<text class="m" x="596.5" y="191" text-anchor="middle">a</text>
+<rect class="f1 grow" x="615" y="173.0" width="21" height="3.0" rx="3" style="animation:f1 72s ease-in-out infinite,grow .9s cubic-bezier(.2,.7,.2,1) 0.55s backwards"><title>mai/2026: 0</title></rect>
+<text class="m" x="625.5" y="191" text-anchor="middle">m</text>
+<rect class="f1 grow" x="644" y="173.0" width="21" height="3.0" rx="3" style="animation:f1 72s ease-in-out infinite,grow .9s cubic-bezier(.2,.7,.2,1) 0.60s backwards"><title>jun/2026: 0</title></rect>
+<text class="m" x="654.5" y="191" text-anchor="middle">j</text>
+<rect class="f1 grow" x="673" y="173.0" width="21" height="3.0" rx="3" style="animation:f1 72s ease-in-out infinite,grow .9s cubic-bezier(.2,.7,.2,1) 0.65s backwards"><title>jul/2026: 0</title></rect>
+<text class="m" x="683.5" y="191" text-anchor="middle">j</text>
+<rect class="f1 grow" x="702" y="173.0" width="21" height="3.0" rx="3" style="animation:f1 72s ease-in-out infinite,grow .9s cubic-bezier(.2,.7,.2,1) 0.70s backwards"><title>ago/2026: 0</title></rect>
+<text class="m" x="712.5" y="191" text-anchor="middle">a</text>
+<rect class="f1 grow" x="731" y="173.0" width="21" height="3.0" rx="3" style="animation:f1 72s ease-in-out infinite,grow .9s cubic-bezier(.2,.7,.2,1) 0.75s backwards"><title>set/2026: 0</title></rect>
+<text class="m" x="741.5" y="191" text-anchor="middle">s</text>
+<rect class="f1 grow" x="760" y="173.0" width="21" height="3.0" rx="3" style="animation:f1 72s ease-in-out infinite,grow .9s cubic-bezier(.2,.7,.2,1) 0.80s backwards"><title>out/2026: 0</title></rect>
+<text class="m" x="770.5" y="191" text-anchor="middle">o</text>
+<rect class="f4 grow" x="789" y="64.0" width="21" height="112.0" rx="3" style="animation:f4 72s ease-in-out infinite,grow .9s cubic-bezier(.2,.7,.2,1) 0.85s backwards"><title>nov/2026: 13</title></rect>
+<text class="m" x="799.5" y="58.0" text-anchor="middle" style="fill:#1f2328">13</text>
+<text class="m" x="799.5" y="191" text-anchor="middle">n</text></g>
+</svg>
