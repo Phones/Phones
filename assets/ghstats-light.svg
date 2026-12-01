@@ -49,29 +49,29 @@
 <text class="m" x="372" y="191" text-anchor="middle">top 92%</text>
 <rect x="439" y="24" width="1" height="172" fill="#eaeef2"/>
 <text class="t" x="466" y="34">contribuições por mês</text>
-<rect class="f3 grow" x="470" y="173.0" width="21" height="3.0" rx="3" style="animation:f3 72s ease-in-out infinite,grow .9s cubic-bezier(.2,.7,.2,1) 0.30s backwards"><title>dez/2025: 3</title></rect>
-<text class="m" x="480.5" y="191" text-anchor="middle">d</text>
-<rect class="f1 grow" x="499" y="173.0" width="21" height="3.0" rx="3" style="animation:f1 72s ease-in-out infinite,grow .9s cubic-bezier(.2,.7,.2,1) 0.35s backwards"><title>jan/2026: 0</title></rect>
-<text class="m" x="509.5" y="191" text-anchor="middle">j</text>
-<rect class="f1 grow" x="528" y="173.0" width="21" height="3.0" rx="3" style="animation:f1 72s ease-in-out infinite,grow .9s cubic-bezier(.2,.7,.2,1) 0.40s backwards"><title>fev/2026: 0</title></rect>
-<text class="m" x="538.5" y="191" text-anchor="middle">f</text>
-<rect class="f1 grow" x="557" y="173.0" width="21" height="3.0" rx="3" style="animation:f1 72s ease-in-out infinite,grow .9s cubic-bezier(.2,.7,.2,1) 0.45s backwards"><title>mar/2026: 0</title></rect>
-<text class="m" x="567.5" y="191" text-anchor="middle">m</text>
-<rect class="f1 grow" x="586" y="173.0" width="21" height="3.0" rx="3" style="animation:f1 72s ease-in-out infinite,grow .9s cubic-bezier(.2,.7,.2,1) 0.50s backwards"><title>abr/2026: 0</title></rect>
-<text class="m" x="596.5" y="191" text-anchor="middle">a</text>
-<rect class="f3 grow" x="615" y="124.8" width="21" height="51.2" rx="3" style="animation:f3 72s ease-in-out infinite,grow .9s cubic-bezier(.2,.7,.2,1) 0.55s backwards"><title>mai/2026: 102</title></rect>
-<text class="m" x="625.5" y="191" text-anchor="middle">m</text>
-<rect class="f3 grow" x="644" y="72.0" width="21" height="104.0" rx="3" style="animation:f3 72s ease-in-out infinite,grow .9s cubic-bezier(.2,.7,.2,1) 0.60s backwards"><title>jun/2026: 207</title></rect>
+<rect class="f1 grow" x="470" y="173.0" width="21" height="3.0" rx="3" style="animation:f1 72s ease-in-out infinite,grow .9s cubic-bezier(.2,.7,.2,1) 0.30s backwards"><title>jan/2026: 0</title></rect>
+<text class="m" x="480.5" y="191" text-anchor="middle">j</text>
+<rect class="f1 grow" x="499" y="173.0" width="21" height="3.0" rx="3" style="animation:f1 72s ease-in-out infinite,grow .9s cubic-bezier(.2,.7,.2,1) 0.35s backwards"><title>fev/2026: 0</title></rect>
+<text class="m" x="509.5" y="191" text-anchor="middle">f</text>
+<rect class="f1 grow" x="528" y="173.0" width="21" height="3.0" rx="3" style="animation:f1 72s ease-in-out infinite,grow .9s cubic-bezier(.2,.7,.2,1) 0.40s backwards"><title>mar/2026: 0</title></rect>
+<text class="m" x="538.5" y="191" text-anchor="middle">m</text>
+<rect class="f1 grow" x="557" y="173.0" width="21" height="3.0" rx="3" style="animation:f1 72s ease-in-out infinite,grow .9s cubic-bezier(.2,.7,.2,1) 0.45s backwards"><title>abr/2026: 0</title></rect>
+<text class="m" x="567.5" y="191" text-anchor="middle">a</text>
+<rect class="f3 grow" x="586" y="124.8" width="21" height="51.2" rx="3" style="animation:f3 72s ease-in-out infinite,grow .9s cubic-bezier(.2,.7,.2,1) 0.50s backwards"><title>mai/2026: 102</title></rect>
+<text class="m" x="596.5" y="191" text-anchor="middle">m</text>
+<rect class="f3 grow" x="615" y="72.0" width="21" height="104.0" rx="3" style="animation:f3 72s ease-in-out infinite,grow .9s cubic-bezier(.2,.7,.2,1) 0.55s backwards"><title>jun/2026: 207</title></rect>
+<text class="m" x="625.5" y="191" text-anchor="middle">j</text>
+<rect class="f4 grow" x="644" y="64.0" width="21" height="112.0" rx="3" style="animation:f4 72s ease-in-out infinite,grow .9s cubic-bezier(.2,.7,.2,1) 0.60s backwards"><title>jul/2026: 223</title></rect>
+<text class="m" x="654.5" y="58.0" text-anchor="middle" style="fill:#1f2328">223</text>
 <text class="m" x="654.5" y="191" text-anchor="middle">j</text>
-<rect class="f4 grow" x="673" y="64.0" width="21" height="112.0" rx="3" style="animation:f4 72s ease-in-out infinite,grow .9s cubic-bezier(.2,.7,.2,1) 0.65s backwards"><title>jul/2026: 223</title></rect>
-<text class="m" x="683.5" y="58.0" text-anchor="middle" style="fill:#1f2328">223</text>
-<text class="m" x="683.5" y="191" text-anchor="middle">j</text>
-<rect class="f3 grow" x="702" y="136.3" width="21" height="39.7" rx="3" style="animation:f3 72s ease-in-out infinite,grow .9s cubic-bezier(.2,.7,.2,1) 0.70s backwards"><title>ago/2026: 79</title></rect>
-<text class="m" x="712.5" y="191" text-anchor="middle">a</text>
-<rect class="f1 grow" x="731" y="173.0" width="21" height="3.0" rx="3" style="animation:f1 72s ease-in-out infinite,grow .9s cubic-bezier(.2,.7,.2,1) 0.75s backwards"><title>set/2026: 0</title></rect>
-<text class="m" x="741.5" y="191" text-anchor="middle">s</text>
-<rect class="f3 grow" x="760" y="159.4" width="21" height="16.6" rx="3" style="animation:f3 72s ease-in-out infinite,grow .9s cubic-bezier(.2,.7,.2,1) 0.80s backwards"><title>out/2026: 33</title></rect>
-<text class="m" x="770.5" y="191" text-anchor="middle">o</text>
-<rect class="f3 grow" x="789" y="163.4" width="21" height="12.6" rx="3" style="animation:f3 72s ease-in-out infinite,grow .9s cubic-bezier(.2,.7,.2,1) 0.85s backwards"><title>nov/2026: 25</title></rect>
-<text class="m" x="799.5" y="191" text-anchor="middle">n</text></g>
+<rect class="f3 grow" x="673" y="136.3" width="21" height="39.7" rx="3" style="animation:f3 72s ease-in-out infinite,grow .9s cubic-bezier(.2,.7,.2,1) 0.65s backwards"><title>ago/2026: 79</title></rect>
+<text class="m" x="683.5" y="191" text-anchor="middle">a</text>
+<rect class="f1 grow" x="702" y="173.0" width="21" height="3.0" rx="3" style="animation:f1 72s ease-in-out infinite,grow .9s cubic-bezier(.2,.7,.2,1) 0.70s backwards"><title>set/2026: 0</title></rect>
+<text class="m" x="712.5" y="191" text-anchor="middle">s</text>
+<rect class="f3 grow" x="731" y="159.4" width="21" height="16.6" rx="3" style="animation:f3 72s ease-in-out infinite,grow .9s cubic-bezier(.2,.7,.2,1) 0.75s backwards"><title>out/2026: 33</title></rect>
+<text class="m" x="741.5" y="191" text-anchor="middle">o</text>
+<rect class="f3 grow" x="760" y="162.9" width="21" height="13.1" rx="3" style="animation:f3 72s ease-in-out infinite,grow .9s cubic-bezier(.2,.7,.2,1) 0.80s backwards"><title>nov/2026: 26</title></rect>
+<text class="m" x="770.5" y="191" text-anchor="middle">n</text>
+<rect class="f1 grow" x="789" y="173.0" width="21" height="3.0" rx="3" style="animation:f1 72s ease-in-out infinite,grow .9s cubic-bezier(.2,.7,.2,1) 0.85s backwards"><title>dez/2026: 0</title></rect>
+<text class="m" x="799.5" y="191" text-anchor="middle">d</text></g>
 </svg>
