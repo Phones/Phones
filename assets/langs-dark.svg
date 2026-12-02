@@ -37,19 +37,19 @@
 <text class="t" x="24" y="30">linguagens</text>
 <text class="m" x="816" y="30" text-anchor="end">por bytes de código nos repositórios</text>
 <clipPath id="bar"><rect x="24" y="44" width="792" height="8" rx="4"/></clipPath><g clip-path="url(#bar)">
-<rect class="f4" x="24.00" y="44" width="362.83" height="8" rx="2" style="transform-box:fill-box;transform-origin:0 50%;animation:f4 72s ease-in-out infinite,growx 1s cubic-bezier(.6,0,.2,1) 0.10s backwards"/>
-<rect class="f3" x="388.83" y="44" width="114.24" height="8" rx="2" style="transform-box:fill-box;transform-origin:0 50%;animation:f3 72s ease-in-out infinite,growx 1s cubic-bezier(.6,0,.2,1) 0.22s backwards"/>
-<rect class="f2" x="505.07" y="44" width="106.51" height="8" rx="2" style="transform-box:fill-box;transform-origin:0 50%;animation:f2 72s ease-in-out infinite,growx 1s cubic-bezier(.6,0,.2,1) 0.34s backwards"/>
-<rect class="f1" x="613.58" y="44" width="96.65" height="8" rx="2" style="transform-box:fill-box;transform-origin:0 50%;animation:f1 72s ease-in-out infinite,growx 1s cubic-bezier(.6,0,.2,1) 0.46s backwards"/>
-<rect class="f1" x="712.23" y="44" width="39.22" height="8" rx="2" style="transform-box:fill-box;transform-origin:0 50%;animation:f1 72s ease-in-out infinite,growx 1s cubic-bezier(.6,0,.2,1) 0.58s backwards"/>
-<rect class="f1" x="753.45" y="44" width="35.36" height="8" rx="2" style="transform-box:fill-box;transform-origin:0 50%;animation:f1 72s ease-in-out infinite,growx 1s cubic-bezier(.6,0,.2,1) 0.70s backwards"/>
-<rect class="f1" x="790.81" y="44" width="23.19" height="8" rx="2" style="transform-box:fill-box;transform-origin:0 50%;animation:f1 72s ease-in-out infinite,growx 1s cubic-bezier(.6,0,.2,1) 0.82s backwards"/>
+<rect class="f4" x="24.00" y="44" width="442.11" height="8" rx="2" style="transform-box:fill-box;transform-origin:0 50%;animation:f4 72s ease-in-out infinite,growx 1s cubic-bezier(.6,0,.2,1) 0.10s backwards"/>
+<rect class="f3" x="468.11" y="44" width="171.58" height="8" rx="2" style="transform-box:fill-box;transform-origin:0 50%;animation:f3 72s ease-in-out infinite,growx 1s cubic-bezier(.6,0,.2,1) 0.22s backwards"/>
+<rect class="f2" x="641.69" y="44" width="67.48" height="8" rx="2" style="transform-box:fill-box;transform-origin:0 50%;animation:f2 72s ease-in-out infinite,growx 1s cubic-bezier(.6,0,.2,1) 0.34s backwards"/>
+<rect class="f1" x="711.17" y="44" width="51.02" height="8" rx="2" style="transform-box:fill-box;transform-origin:0 50%;animation:f1 72s ease-in-out infinite,growx 1s cubic-bezier(.6,0,.2,1) 0.46s backwards"/>
+<rect class="f1" x="764.18" y="44" width="16.80" height="8" rx="2" style="transform-box:fill-box;transform-origin:0 50%;animation:f1 72s ease-in-out infinite,growx 1s cubic-bezier(.6,0,.2,1) 0.58s backwards"/>
+<rect class="f1" x="782.98" y="44" width="15.04" height="8" rx="2" style="transform-box:fill-box;transform-origin:0 50%;animation:f1 72s ease-in-out infinite,growx 1s cubic-bezier(.6,0,.2,1) 0.70s backwards"/>
+<rect class="f1" x="800.03" y="44" width="13.97" height="8" rx="2" style="transform-box:fill-box;transform-origin:0 50%;animation:f1 72s ease-in-out infinite,growx 1s cubic-bezier(.6,0,.2,1) 0.82s backwards"/>
 </g>
-<g class="pop" style="animation-delay:0.40s"><circle class="f4" cx="28.0" cy="80" r="4"/><text class="lb" x="38.0" y="84" style="fill:#e6edf3">CSS<tspan class="m" dx="6">46,1%</tspan></text></g>
-<g class="pop" style="animation-delay:0.48s"><circle class="f3" cx="116.4" cy="80" r="4"/><text class="lb" x="126.4" y="84" style="fill:#e6edf3">Shell<tspan class="m" dx="6">14,7%</tspan></text></g>
-<g class="pop" style="animation-delay:0.56s"><circle class="f2" cx="220.4" cy="80" r="4"/><text class="lb" x="230.4" y="84" style="fill:#e6edf3">Python<tspan class="m" dx="6">13,7%</tspan></text></g>
-<g class="pop" style="animation-delay:0.64s"><circle class="f1" cx="332.2" cy="80" r="4"/><text class="lb" x="342.2" y="84" style="fill:#e6edf3">TypeScript<tspan class="m" dx="6">12,5%</tspan></text></g>
-<g class="pop" style="animation-delay:0.72s"><circle class="f1" cx="475.2" cy="80" r="4"/><text class="lb" x="485.2" y="84" style="fill:#e6edf3">SCSS<tspan class="m" dx="6">5,2%</tspan></text></g>
-<g class="pop" style="animation-delay:0.80s"><circle class="f1" cx="565.2" cy="80" r="4"/><text class="lb" x="575.2" y="84" style="fill:#e6edf3">Lua<tspan class="m" dx="6">4,7%</tspan></text></g>
-<g class="pop" style="animation-delay:0.88s"><circle class="f1" cx="647.4" cy="80" r="4"/><text class="lb" x="657.4" y="84" style="fill:#e6edf3">Outras<tspan class="m" dx="6">3,2%</tspan></text></g></g>
+<g class="pop" style="animation-delay:0.40s"><circle class="f4" cx="28.0" cy="80" r="4"/><text class="lb" x="38.0" y="84" style="fill:#e6edf3">TypeScript<tspan class="m" dx="6">56,1%</tspan></text></g>
+<g class="pop" style="animation-delay:0.48s"><circle class="f3" cx="171.0" cy="80" r="4"/><text class="lb" x="181.0" y="84" style="fill:#e6edf3">CSS<tspan class="m" dx="6">21,9%</tspan></text></g>
+<g class="pop" style="animation-delay:0.56s"><circle class="f2" cx="259.4" cy="80" r="4"/><text class="lb" x="269.4" y="84" style="fill:#e6edf3">Python<tspan class="m" dx="6">8,8%</tspan></text></g>
+<g class="pop" style="animation-delay:0.64s"><circle class="f1" cx="365.0" cy="80" r="4"/><text class="lb" x="375.0" y="84" style="fill:#e6edf3">Shell<tspan class="m" dx="6">6,7%</tspan></text></g>
+<g class="pop" style="animation-delay:0.72s"><circle class="f1" cx="462.8" cy="80" r="4"/><text class="lb" x="472.8" y="84" style="fill:#e6edf3">SCSS<tspan class="m" dx="6">2,4%</tspan></text></g>
+<g class="pop" style="animation-delay:0.80s"><circle class="f1" cx="552.8" cy="80" r="4"/><text class="lb" x="562.8" y="84" style="fill:#e6edf3">Lua<tspan class="m" dx="6">2,2%</tspan></text></g>
+<g class="pop" style="animation-delay:0.88s"><circle class="f1" cx="635.0" cy="80" r="4"/><text class="lb" x="645.0" y="84" style="fill:#e6edf3">Outras<tspan class="m" dx="6">2,0%</tspan></text></g></g>
 </svg>
