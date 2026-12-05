@@ -72,6 +72,6 @@
 <text class="m" x="741.5" y="191" text-anchor="middle">o</text>
 <rect class="f3 grow" x="760" y="160.9" width="21" height="15.1" rx="3" style="animation:f3 72s ease-in-out infinite,grow .9s cubic-bezier(.2,.7,.2,1) 0.80s backwards"><title>nov/2026: 30</title></rect>
 <text class="m" x="770.5" y="191" text-anchor="middle">n</text>
-<rect class="f3 grow" x="789" y="170.0" width="21" height="6.0" rx="3" style="animation:f3 72s ease-in-out infinite,grow .9s cubic-bezier(.2,.7,.2,1) 0.85s backwards"><title>dez/2026: 12</title></rect>
+<rect class="f3 grow" x="789" y="169.0" width="21" height="7.0" rx="3" style="animation:f3 72s ease-in-out infinite,grow .9s cubic-bezier(.2,.7,.2,1) 0.85s backwards"><title>dez/2026: 14</title></rect>
 <text class="m" x="799.5" y="191" text-anchor="middle">d</text></g>
 </svg>
