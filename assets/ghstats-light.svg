@@ -36,17 +36,17 @@
 <g class="rise"><rect class="card" x=".5" y=".5" width="839" height="219" rx="12"/>
 <text class="t" x="24" y="34">estatísticas</text>
 <text class="m" x="286" y="34" text-anchor="end">último ano</text>
-<g class="pop" style="animation-delay:0.20s"><g class="ic" transform="translate(24,54)"><circle cx="8" cy="8" r="3"/><path d="M1 8h4M11 8h4"/></g><text class="lb" x="52" y="66">commits</text><text class="v" x="286" y="66" text-anchor="end">21</text></g>
-<g class="pop" style="animation-delay:0.27s"><g class="ic" transform="translate(24,84)"><circle cx="4" cy="3.5" r="1.8"/><circle cx="4" cy="12.5" r="1.8"/><circle cx="12" cy="12.5" r="1.8"/><path d="M4 5.3v5.4M12 10.7V6.5a2 2 0 0 0-2-2H7.5M9 3l-1.5 1.5L9 6"/></g><text class="lb" x="52" y="96">pull requests</text><text class="v" x="286" y="96" text-anchor="end">1</text></g>
+<g class="pop" style="animation-delay:0.20s"><g class="ic" transform="translate(24,54)"><circle cx="8" cy="8" r="3"/><path d="M1 8h4M11 8h4"/></g><text class="lb" x="52" y="66">commits</text><text class="v" x="286" y="66" text-anchor="end">22</text></g>
+<g class="pop" style="animation-delay:0.27s"><g class="ic" transform="translate(24,84)"><circle cx="4" cy="3.5" r="1.8"/><circle cx="4" cy="12.5" r="1.8"/><circle cx="12" cy="12.5" r="1.8"/><path d="M4 5.3v5.4M12 10.7V6.5a2 2 0 0 0-2-2H7.5M9 3l-1.5 1.5L9 6"/></g><text class="lb" x="52" y="96">pull requests</text><text class="v" x="286" y="96" text-anchor="end">2</text></g>
 <g class="pop" style="animation-delay:0.34s"><g class="ic" transform="translate(24,114)"><circle cx="8" cy="8" r="6"/><circle cx="8" cy="8" r="1" fill="currentColor"/></g><text class="lb" x="52" y="126">issues</text><text class="v" x="286" y="126" text-anchor="end">0</text></g>
 <g class="pop" style="animation-delay:0.41s"><g class="ic" transform="translate(24,144)"><path d="M1.5 8S4 3.5 8 3.5 14.5 8 14.5 8 12 12.5 8 12.5 1.5 8 1.5 8z"/><circle cx="8" cy="8" r="2"/></g><text class="lb" x="52" y="156">code reviews</text><text class="v" x="286" y="156" text-anchor="end">0</text></g>
 <g class="pop" style="animation-delay:0.48s"><g class="ic" transform="translate(24,174)"><path d="M3 13.5V3a1.5 1.5 0 0 1 1.5-1.5H13v10H4.5A1.5 1.5 0 0 0 3 13a1.5 1.5 0 0 0 1.5 1.5H13"/></g><text class="lb" x="52" y="186">contribuiu em</text><text class="v" x="286" y="186" text-anchor="end">4</text></g>
 <rect x="305" y="24" width="1" height="172" fill="#eaeef2"/>
 <text class="t" x="372" y="34" text-anchor="middle">rank</text>
 <circle cx="372" cy="112" r="44" fill="none" stroke="#eaeef2" stroke-width="7"/>
-<circle class="s3" cx="372" cy="112" r="44" fill="none" stroke-width="7" stroke-linecap="round" stroke-dasharray="276.5" stroke-dashoffset="250.3" transform="rotate(-90 372 112)" style="animation:s3 72s ease-in-out infinite,ring 1.4s cubic-bezier(.2,.7,.2,1) .3s backwards"/>
+<circle class="s3" cx="372" cy="112" r="44" fill="none" stroke-width="7" stroke-linecap="round" stroke-dasharray="276.5" stroke-dashoffset="249.3" transform="rotate(-90 372 112)" style="animation:s3 72s ease-in-out infinite,ring 1.4s cubic-bezier(.2,.7,.2,1) .3s backwards"/>
 <text x="372" y="122" text-anchor="middle" style="font:700 28px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#1f2328">C</text>
-<text class="m" x="372" y="191" text-anchor="middle">top 91%</text>
+<text class="m" x="372" y="191" text-anchor="middle">top 90%</text>
 <rect x="439" y="24" width="1" height="172" fill="#eaeef2"/>
 <text class="t" x="466" y="34">contribuições por mês</text>
 <rect class="f1 grow" x="470" y="173.0" width="21" height="3.0" rx="3" style="animation:f1 72s ease-in-out infinite,grow .9s cubic-bezier(.2,.7,.2,1) 0.30s backwards"><title>jan/2026: 0</title></rect>
@@ -72,6 +72,6 @@
 <text class="m" x="741.5" y="191" text-anchor="middle">o</text>
 <rect class="f3 grow" x="760" y="160.9" width="21" height="15.1" rx="3" style="animation:f3 72s ease-in-out infinite,grow .9s cubic-bezier(.2,.7,.2,1) 0.80s backwards"><title>nov/2026: 30</title></rect>
 <text class="m" x="770.5" y="191" text-anchor="middle">n</text>
-<rect class="f3 grow" x="789" y="166.5" width="21" height="9.5" rx="3" style="animation:f3 72s ease-in-out infinite,grow .9s cubic-bezier(.2,.7,.2,1) 0.85s backwards"><title>dez/2026: 19</title></rect>
+<rect class="f3 grow" x="789" y="165.5" width="21" height="10.5" rx="3" style="animation:f3 72s ease-in-out infinite,grow .9s cubic-bezier(.2,.7,.2,1) 0.85s backwards"><title>dez/2026: 21</title></rect>
 <text class="m" x="799.5" y="191" text-anchor="middle">d</text></g>
 </svg>
