@@ -36,7 +36,7 @@
 <g class="rise"><rect class="card" x=".5" y=".5" width="839" height="249" rx="12"/>
 <g class="pop" style="animation-delay:0.15s"><text class="big" x="24.0" y="63">771</text><text class="l" x="24.0" y="85">contribuições</text></g>
 <g class="pop" style="animation-delay:0.23s"><text class="big" x="182.5" y="63">7</text><text class="l" x="182.5" y="85">repos públicos</text></g>
-<g class="pop" style="animation-delay:0.31s"><text class="big" x="341.0" y="63">3</text><text class="l" x="341.0" y="85">estrelas</text></g>
+<g class="pop" style="animation-delay:0.31s"><text class="big" x="341.0" y="63">4</text><text class="l" x="341.0" y="85">estrelas</text></g>
 <g class="pop" style="animation-delay:0.39s"><text class="big" x="499.5" y="63">7</text><text class="l" x="499.5" y="85">seguidores</text></g>
 <g class="pop" style="animation-delay:0.47s"><text class="big" x="658.0" y="63">18d</text><text class="l" x="658.0" y="85">maior sequência</text></g>
 <rect x="24" y="101" width="792" height="1" fill="#21262d"/>
